@@ -1,0 +1,24 @@
+name: edge60-odds
+on:
+  workflow_dispatch:
+    inputs:
+      seasons: {description: "Season end years", default: "2020,2021,2022,2023,2024,2025,2026,2027"}
+      sample: {description: "Games per season (0 = all)", default: "0"}
+permissions: {contents: write}
+concurrency: {group: edge60, cancel-in-progress: false}
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13"}
+      - run: |
+          if [ "${{ inputs.sample }}" != "0" ]; then python3 edge60/ingest/espn_odds.py edge60/data/game_ids.csv /tmp/probe.jsonl.gz "${{ inputs.seasons }}" "${{ inputs.sample }}"
+          else python3 edge60/ingest/espn_odds.py edge60/data/game_ids.csv edge60/data/raw_odds.jsonl.gz "${{ inputs.seasons }}"; fi
+      - run: |
+          git config user.name "anthonyhaap"; git config user.email "248967658+anthonyhaap@users.noreply.github.com"
+          git add edge60; git diff --cached --quiet || git commit -m "edge60: collect odds"
+          git pull --rebase -q; git push
