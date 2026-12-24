@@ -55,6 +55,8 @@ tr:last-child td{border-bottom:0}
 .edge{display:flex;align-items:center;justify-content:flex-end;gap:8px}
 .edge i{display:block;height:8px;background:var(--bar);border-right:3px solid var(--model);border-radius:1px}
 .chip{display:inline-block;font-size:10px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;padding:1px 6px;border-radius:2px;border:1px solid var(--warn);color:var(--warn);margin-left:6px;vertical-align:middle}
+.e60 td:first-child,.e60 th{white-space:normal}
+.e60 td,.e60 th{padding-left:5px;padding-right:5px}
 .none{color:var(--muted)}
 .controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
 button{font:inherit;font-size:13px;font-weight:500;padding:5px 12px;border:1px solid var(--rule);background:var(--surface);color:var(--ink);border-radius:3px;cursor:pointer}
@@ -73,6 +75,13 @@ button:focus-visible{outline:2px solid var(--model);outline-offset:2px}
 
   <div class="notice"><strong id="vhead"></strong> <span id="verdict"></span> Use this page to study games, not to pick bets.</div>
 
+  <section class="panel">
+    <h2>EDGE60: does any rule beat the book?</h2>
+    <div class="scroll"><table class="small e60" id="e60"></table></div>
+    <div class="scroll"><table class="small" id="e60p" style="margin-top:10px"></table></div>
+    <div class="meta" style="margin-top:8px">★ marks the two promising rules. They were singled out after seeing these results, so expect worse going forward. Backtest columns are pretend one-unit bets at opening lines. Live picks are logged before tipoff at the price on offer and never changed. No rule is proven. Wait for 300 graded live picks.</div>
+  </section>
+
   <div class="grid">
     <section class="panel">
       <h2>Every game this season</h2>
@@ -90,13 +99,6 @@ button:focus-visible{outline:2px solid var(--model);outline-offset:2px}
       <div class="meta" id="backnote" style="margin-top:8px"></div>
     </section>
   </div>
-
-  <section class="panel">
-    <h2>EDGE60 paper test</h2>
-    <div class="scroll"><table class="small" id="e60"></table></div>
-    <div class="scroll"><table class="small" id="e60p" style="margin-top:10px"></table></div>
-    <div class="meta" style="margin-top:8px">Pretend one-unit bets, logged before tipoff from December 24, 2026 and never changed. Underdogs and unders looked promising in backtests at opening lines. The rest are tracked for comparison. No rule is proven, and none means much before 300 graded picks.</div>
-  </section>
 
   <section class="panel">
     <h2>Next games</h2>
@@ -161,8 +163,8 @@ $("meta").textContent = "Results through " + fmtDate(D.slate.data_through).repla
 })();
 
 (function(){
-  const t=$("e60"), h=el("tr"); ["Rule","Logged","Won","Lost","Units"].forEach(x=>h.appendChild(el("th","",x))); t.appendChild(h);
-  D.edge60.rows.forEach(r=>{const q=el("tr"),a=el("td","",r[0]); if(r[5]) a.appendChild(el("span","chip","Promising")); q.appendChild(a); [r[1],r[2],r[3],(r[4]>0?"+":"")+r[4].toFixed(2)].forEach(v=>q.appendChild(el("td","",String(v)))); t.appendChild(q);});
+  const t=$("e60"), h=el("tr"), pc=v=>(v>0?"+":"")+(100*v).toFixed(1)+"%"; ["Rule","Since 2025-26","This season","Live picks","Live W-L"].forEach(x=>h.appendChild(el("th","",x))); t.appendChild(h);
+  D.edge60.rows.forEach(r=>{const q=el("tr"); q.appendChild(el("td",r[5]?"team":"",(r[5]?"★ ":"")+r[0])); [r[6],r[7]].forEach(v=>{const c=el("td",v[0]>0?"m":"none",pc(v[0])); c.appendChild(el("div","at",v[1].toLocaleString()+" bets")); q.appendChild(c);}); q.appendChild(el("td","",String(r[1]))); q.appendChild(el("td","",r[2]+"-"+r[3])); t.appendChild(q);});
   if(!D.edge60.open.length) return; const p=$("e60p"), g=el("tr"); ["Open pick","Odds","Model chance"].forEach(x=>g.appendChild(el("th","",x))); p.appendChild(g);
   D.edge60.open.forEach(e=>{const q=el("tr"); const s=e.market==="total"?e.away+" / "+e.home+" "+e.side+" "+e.line:(e.side==="home"?e.home:e.away)+(e.market==="spread"?" "+(e.line>0?"+":"")+e.line:" to win"); [s,(e.odds>0?"+":"")+e.odds,(100*e.p).toFixed(0)+"%"].forEach(v=>q.appendChild(el("td","",v))); p.appendChild(q);});
 })();
