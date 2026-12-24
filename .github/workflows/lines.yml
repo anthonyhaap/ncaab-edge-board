@@ -1,0 +1,23 @@
+name: lines
+on:
+  schedule: [{cron: "41 16-23,0-3 * * *"}]   # UTC
+  workflow_dispatch:
+permissions: {contents: write}
+concurrency: {group: board, cancel-in-progress: false}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13"}
+
+      - run: python3 job/lines.py
+      - name: Save results
+        if: always()
+        run: |
+          git config user.name "ncaab-board"; git config user.email "actions@users.noreply.github.com"
+          git add data site; git diff --cached --quiet || git commit -m "lines $(date -u +%FT%H:%MZ)"
+          git pull --rebase -q; git push

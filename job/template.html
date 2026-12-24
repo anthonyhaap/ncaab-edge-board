@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NCAAB Edge Board</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: an arena odds board. Summary strip on top, one dense ranked table below. */
+:root{
+  --bg:#f2f4f6; --surface:#ffffff; --ink:#16202b; --muted:#5b6876; --rule:#d9dfe5;
+  --model:#0b6b5a; --market:#3a4bb0; --warn:#a15c00; --warn-bg:#fdf1dc; --bar:#cfe6e0;
+  --display:"Barlow Condensed","Arial Narrow",sans-serif; --body:"IBM Plex Sans",system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0f141a; --surface:#171f28; --ink:#e7ecf1; --muted:#93a1af; --rule:#2a3541;
+    --model:#46c7aa; --market:#98a4ff; --warn:#f0b35a; --warn-bg:#33270f; --bar:#1f4a41; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0f141a; --surface:#171f28; --ink:#e7ecf1; --muted:#93a1af; --rule:#2a3541;
+  --model:#46c7aa; --market:#98a4ff; --warn:#f0b35a; --warn-bg:#33270f; --bar:#1f4a41; color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.45}
+.wrap{max-width:1120px;margin:0 auto;padding:24px 16px 48px;display:flex;flex-direction:column;gap:20px}
+header{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:8px 24px;border-bottom:3px solid var(--ink);padding-bottom:10px}
+h1{font-family:var(--display);font-weight:700;font-size:40px;line-height:1;margin:0;letter-spacing:.01em;text-transform:uppercase}
+.slate{font-family:var(--display);font-size:22px;font-weight:600;color:var(--model)}
+.meta{color:var(--muted);font-size:13px}
+h2{font-family:var(--display);font-weight:600;font-size:22px;text-transform:uppercase;letter-spacing:.03em;margin:0 0 8px;text-wrap:balance}
+.notice{background:var(--warn-bg);border-left:4px solid var(--warn);padding:10px 14px;border-radius:2px}
+.notice strong{color:var(--warn)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.panel{background:var(--surface);border:1px solid var(--rule);border-radius:4px;padding:14px 16px}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th{font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);font-weight:600;text-align:right;padding:6px 6px;border-bottom:1px solid var(--rule);white-space:normal;vertical-align:bottom}
+td{padding:7px 6px;border-bottom:1px solid var(--rule);text-align:right;white-space:nowrap}
+th:first-child,td:first-child,th.l,td.l{text-align:left}
+tr:last-child td{border-bottom:0}
+.small td,.small th{padding:5px 8px;font-size:14px}
+.scroll{overflow-x:auto}
+.board td.match{white-space:normal;min-width:230px}
+.board td{vertical-align:top}
+.team{font-weight:600}
+.why{color:var(--muted);font-size:12px;line-height:1.35;margin-top:3px}
+.at{color:var(--muted);font-size:12px}
+.m{color:var(--model);font-weight:600}
+.k{color:var(--market);font-weight:600}
+.pick{font-weight:600}
+.edge{display:flex;align-items:center;justify-content:flex-end;gap:8px}
+.edge i{display:block;height:8px;background:var(--bar);border-right:3px solid var(--model);border-radius:1px}
+.chip{display:inline-block;font-size:10px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;padding:1px 6px;border-radius:2px;border:1px solid var(--warn);color:var(--warn);margin-left:6px;vertical-align:middle}
+.none{color:var(--muted)}
+.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
+button{font:inherit;font-size:13px;font-weight:500;padding:5px 12px;border:1px solid var(--rule);background:var(--surface);color:var(--ink);border-radius:3px;cursor:pointer}
+button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+button:focus-visible{outline:2px solid var(--model);outline-offset:2px}
+.foot{color:var(--muted);font-size:13px;max-width:70ch}
+.foot p{margin:0 0 8px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div><h1>NCAAB Edge Board</h1><div class="slate" id="slate"></div></div>
+    <div class="meta" id="meta"></div>
+  </header>
+
+  <div class="notice"><strong id="vhead"></strong> <span id="verdict"></span> Use this page to study games, not to pick bets.</div>
+
+  <div class="grid">
+    <section class="panel">
+      <h2>Every game this season</h2>
+      <div class="scroll"><table class="small" id="sea"></table></div>
+      <div class="meta" id="seanote" style="margin-top:8px"></div>
+    </section>
+    <section class="panel">
+      <h2>Picks logged before tipoff</h2>
+      <div class="scroll"><table class="small" id="score"></table></div>
+      <div class="meta" id="scorenote" style="margin-top:8px"></div>
+    </section>
+    <section class="panel">
+      <h2>Last season's backtest</h2>
+      <div class="scroll"><table class="small" id="back"></table></div>
+      <div class="meta" id="backnote" style="margin-top:8px"></div>
+    </section>
+  </div>
+
+  <section class="panel">
+    <h2>Next games</h2>
+    <div class="controls">
+      <span class="meta">Sort by</span>
+      <button id="s-edge" aria-pressed="true">Biggest gap</button>
+      <button id="s-time" aria-pressed="false">Tip time</button>
+      <button id="s-win" aria-pressed="false">Model win chance</button>
+    </div>
+    <div class="scroll"><table class="board" id="board"></table></div>
+  </section>
+
+  <div class="foot">
+    <p><strong>How to read it.</strong> Spreads are from the home team's side: -6.5 means the home team is favored by 6.5. The gap is the model's expected home margin plus the line. The pick is the side of the spread the model prefers.</p>
+    <p><strong>Low data</strong> marks games where a team has played two or fewer games this season, so its rating still leans on last year's roster. <strong>Big gap</strong> marks disagreements of 4 points or more. In the backtest those picks did worse, usually because the sportsbook knew something the model did not, such as an injury.</p>
+    <p><strong>Model, version 3.</strong> Combines opponent-adjusted team ratings and team stats, player value carried across transfers, recent absences, form, home court, travel, time zones, altitude, rest and tip time. Matchup and isolation-scoring terms were tested and left out because they did not improve predictions. It does not read injury news: "missed last game" comes from box scores.</p>
+  </div>
+</div>
+<script>
+const D = /*__DATA__*/null;
+const $ = id => document.getElementById(id);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; };
+const sgn = (x, d=1) => (x > 0 ? "+" : "") + x.toFixed(d);
+const imp = a => a < 0 ? -a / (-a + 100) : 100 / (a + 100);
+const pct = p => (Math.min(0.999, Math.max(0.001, p)) * 100).toFixed(p > 0.995 || p < 0.005 ? 1 : 0) + "%";
+const fmtDate = iso => new Date(iso + "T12:00:00").toLocaleDateString(undefined, {weekday:"long", month:"long", day:"numeric", year:"numeric"});
+const fmtStamp = iso => new Date(iso).toLocaleString(undefined, {month:"short", day:"numeric", hour:"numeric", minute:"2-digit"});
+
+const dates = [...new Set(D.slate.games.map(g => g.date))];
+$("slate").textContent = fmtDate(dates[0]) + (dates.length > 1 ? " to " + fmtDate(dates[dates.length-1]) : "");
+$("meta").textContent = "Results through " + fmtDate(D.slate.data_through).replace(/, \d{4}$/, "") + (D.slate.games.some(g => g.line) ? " · DraftKings lines via ESPN, captured " + fmtStamp(D.fetched) : " · Lines not captured for these games yet");
+
+// scorecard
+(function(){
+  const t = $("score"); const h = el("tr");
+  ["Gap of at least", "Picks logged", "Graded", "Won", "Win rate"].forEach(x => h.appendChild(el("th", "", x)));
+  t.appendChild(h);
+  D.buckets.forEach(b => { const r = el("tr");
+    r.appendChild(el("td", "", b.th === 0 ? "Any" : b.th + " pts"));
+    r.appendChild(el("td", "", String(b.logged))); r.appendChild(el("td", "", String(b.graded)));
+    r.appendChild(el("td", "", String(b.wins)));
+    r.appendChild(el("td", b.graded ? "" : "none", b.graded ? (100 * b.wins / b.graded).toFixed(1) + "%" : "n/a"));
+    t.appendChild(r); });
+  const c = D.slate.season_check;
+  $("scorenote").textContent = "Version 3 picks only, each frozen before tipoff. "+(D.moved[0] ? "After the pick, the line moved toward the model in "+D.moved[1]+" of "+D.moved[0]+" graded games that moved. " : "")+"Version 2 went 13-15 on November 15.";
+})();
+(function(){
+  const t = $("back"); const h = el("tr");
+  ["Gap of at least", "Bets", "Win rate"].forEach(x => h.appendChild(el("th", "", x))); t.appendChild(h);
+  D.backtest.rows.forEach(r => { const tr = el("tr");
+    tr.appendChild(el("td", "", r[0] === 0 ? "Any" : r[0] + " pts")); tr.appendChild(el("td", "", String(r[1]))); tr.appendChild(el("td", "", r[2].toFixed(1) + "%"));
+    t.appendChild(tr); });
+  $("backnote").textContent = "2025-26, sample of " + D.backtest.games + " games against the DraftKings closing spread. Average miss on the margin: model " +
+    D.backtest.model_mae + " points, DraftKings " + D.backtest.market_mae + ". Every row's range includes break-even.";
+})();
+
+(function(){
+  const S = D.season, t = $("sea"), h = el("tr"); ["Gap of at least","Bets","Won","Win rate"].forEach(x => h.appendChild(el("th","",x))); t.appendChild(h);
+  S.rows.forEach(r => { const q = el("tr"); [r[0] ? r[0]+" pts" : "Any", r[1], r[2], (100*r[2]/r[1]).toFixed(1)+"%"].forEach(v => q.appendChild(el("td","",String(v)))); t.appendChild(q); });
+  $("seanote").textContent = "Replayed day by day using only earlier results. Break-even at -110 is 52.4%. Average miss on the margin: model "+S.model_mae+" points, betting line "+S.line_mae+". Lines come from ESPN's play-by-play feed.";
+  const a = S.rows[0]; const wr = 100*a[2]/a[1]; $("vhead").textContent = wr < 52.4 ? "Losing to the spread this season." : "Above break-even so far, not proven."; $("verdict").textContent = "Against "+a[1].toLocaleString()+" spreads, the model's side won "+(100*a[2]/a[1]).toFixed(1)+"%. Break-even is 52.4%. It picks "+(100*S.model_pct).toFixed(1)+"% of winners; simply taking the betting favorite picks "+(100*S.fav_pct).toFixed(1)+"%.";
+})();
+
+// board
+const rows = D.slate.games.map(g => { const L = g.line && g.line.sp !== null ? g.line.sp : null;
+  const edge = L === null ? null : g.m + L;
+  const mk = g.line && g.line.hml !== null && g.line.aml !== null ? imp(g.line.hml) / (imp(g.line.hml) + imp(g.line.aml)) : null;
+  return Object.assign({}, g, {L, edge, mk}); });
+const maxEdge = Math.max(1, ...rows.map(r => r.edge === null ? 0 : Math.abs(r.edge)));
+function draw(mode){
+  const t = $("board"); t.textContent = "";
+  const h = el("tr");
+  [["Tip","l"],["Matchup","l"],["Model spread",""],["DK spread",""],["Gap",""],["Model's side","l"],["Home win% model",""],["Home win% DK",""],["Total model",""],["Total DK",""]]
+    .forEach(([x,c]) => h.appendChild(el("th", c, x)));
+  t.appendChild(h);
+  const s = rows.slice().sort((a,b) => mode === "time" ? a.tip.localeCompare(b.tip)
+    : mode === "win" ? Math.max(b.p,1-b.p) - Math.max(a.p,1-a.p)
+    : (b.edge === null ? -1 : Math.abs(b.edge)) - (a.edge === null ? -1 : Math.abs(a.edge)));
+  s.forEach(g => { const r = el("tr");
+    r.appendChild(el("td", "l", new Date(g.tip).toLocaleString(undefined, {weekday:"short", hour:"numeric", minute:"2-digit"})));
+    const m = el("td", "l match"); m.appendChild(el("span", "", g.away + " ")); m.appendChild(el("span", "at", g.neutral ? "vs " : "at "));
+    m.appendChild(el("span", "team", g.home)); if (g.why && g.why.length) { const y = el("div","why"); g.why.forEach(w => y.appendChild(el("div","",w))); m.whyEl = y; } if (g.gp <= 2) m.appendChild(el("span", "chip", "Low data"));
+    if (m.whyEl) m.appendChild(m.whyEl);
+    r.appendChild(m);
+    r.appendChild(el("td", "m", sgn(-g.m)));
+    r.appendChild(el("td", g.L === null ? "none" : "k", g.L === null ? "no line" : sgn(g.L)));
+    const e = el("td"); if (g.edge === null) { e.className = "none"; e.textContent = "n/a"; } else {
+      const w = el("div", "edge"); const bar = el("i"); bar.style.width = Math.round(60 * Math.abs(g.edge) / maxEdge) + "px";
+      w.appendChild(bar); w.appendChild(el("span", "", Math.abs(g.edge).toFixed(1))); e.appendChild(w); }
+    r.appendChild(e);
+    const p = el("td", "l"); if (g.edge === null) { p.className = "l none"; p.textContent = "n/a"; } else {
+      p.appendChild(el("span", "pick", g.edge > 0 ? g.home + " " + sgn(g.L) : g.away + " " + sgn(-g.L)));
+      if (Math.abs(g.edge) >= 4) p.appendChild(el("span", "chip", "Big gap")); }
+    r.appendChild(p);
+    r.appendChild(el("td", "m", pct(g.p)));
+    r.appendChild(el("td", g.mk === null ? "none" : "k", g.mk === null ? "n/a" : pct(g.mk)));
+    r.appendChild(el("td", "m", g.t.toFixed(1)));
+    r.appendChild(el("td", g.line && g.line.tot !== null ? "k" : "none", g.line && g.line.tot !== null ? g.line.tot.toFixed(1) : "n/a"));
+    t.appendChild(r); });
+  [["s-edge","edge"],["s-time","time"],["s-win","win"]].forEach(([id,k]) => $(id).setAttribute("aria-pressed", String(k === mode)));
+}
+$("s-edge").addEventListener("click", () => draw("edge"));
+$("s-time").addEventListener("click", () => draw("time"));
+$("s-win").addEventListener("click", () => draw("win"));
+draw(D.slate.games.some(g => g.line) ? "edge" : "time");
+</script>
+</body>
+</html>
