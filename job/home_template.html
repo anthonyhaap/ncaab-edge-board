@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Who Wins? College Hoops Predictions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: a scoreboard anyone can read. Games first, then how good the picks are, then the experiment. */
+:root{
+  --bg:#f2f4f6; --surface:#ffffff; --ink:#16202b; --muted:#5b6876; --rule:#d9dfe5;
+  --model:#0b6b5a; --market:#3a4bb0; --warn:#a15c00; --warn-bg:#fdf1dc; --bar:#cfe6e0;
+  --display:"Barlow Condensed","Arial Narrow",sans-serif; --body:"IBM Plex Sans",system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0f141a; --surface:#171f28; --ink:#e7ecf1; --muted:#93a1af; --rule:#2a3541;
+    --model:#46c7aa; --market:#98a4ff; --warn:#f0b35a; --warn-bg:#33270f; --bar:#1f4a41; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0f141a; --surface:#171f28; --ink:#e7ecf1; --muted:#93a1af; --rule:#2a3541;
+  --model:#46c7aa; --market:#98a4ff; --warn:#f0b35a; --warn-bg:#33270f; --bar:#1f4a41; color-scheme:dark;
+}
+*{box-sizing:border-box}html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.5}
+.wrap{max-width:720px;margin:0 auto;padding:20px 16px 48px;display:flex;flex-direction:column;gap:28px}
+nav{display:flex;gap:4px}
+nav a{font-family:var(--display);font-weight:600;font-size:18px;text-transform:uppercase;letter-spacing:.03em;color:var(--muted);text-decoration:none;padding:6px 12px;border-radius:3px;border:1px solid var(--rule);background:var(--surface)}
+nav a[aria-current]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+nav a:focus-visible{outline:2px solid var(--model);outline-offset:2px}
+h1{font-family:var(--display);font-weight:700;font-size:52px;line-height:.95;margin:0 0 8px;text-transform:uppercase;text-wrap:balance}
+h2{font-family:var(--display);font-weight:700;font-size:28px;line-height:1.1;text-transform:uppercase;margin:0 0 4px;text-wrap:balance}
+p{margin:0;max-width:62ch}.mut{color:var(--muted);font-size:14px}
+.day{font-family:var(--display);font-weight:600;font-size:20px;color:var(--model);margin:18px 0 8px}
+.games{display:grid;gap:10px}
+.g{background:var(--surface);border:1px solid var(--rule);border-radius:4px;padding:12px 14px}
+.row{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.row b{font-weight:600}.row.l{color:var(--muted)}
+.p{font-family:var(--display);font-weight:700;font-size:24px;line-height:1.2;font-variant-numeric:tabular-nums}
+.l .p{font-weight:500}
+.bar{height:8px;border-radius:2px;background:var(--rule);margin:8px 0 6px;overflow:hidden;display:flex}
+.bar i{display:block;background:var(--model)}
+.foot{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;color:var(--muted);font-size:13px}
+.big{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+.big div{background:var(--surface);border:1px solid var(--rule);border-radius:4px;padding:12px 14px}
+.big strong{display:block;font-family:var(--display);font-size:46px;line-height:1;font-weight:700}
+.big .a strong{color:var(--model)}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th{text-align:right;font-size:13px;color:var(--muted);font-weight:500;padding:6px 4px;border-bottom:1px solid var(--rule)}
+td{text-align:right;padding:9px 4px;border-bottom:1px solid var(--rule)}th:first-child,td:first-child{text-align:left}
+.res td{font-size:15px}.y{color:var(--model);font-weight:600}.n{color:var(--warn);font-weight:600}
+button{font:inherit;font-size:15px;font-weight:500;padding:9px 16px;border:1px solid var(--rule);background:var(--surface);color:var(--ink);border-radius:3px;cursor:pointer;margin-top:10px}
+button:focus-visible{outline:2px solid var(--model);outline-offset:2px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav><a href="/" aria-current="page">Games</a><a href="/teams">Teams</a><a href="/board">Details</a></nav>
+  <header><h1>Who wins tonight?</h1><p id="intro"></p></header>
+  <section><div id="games"></div><button id="more" hidden></button></section>
+  <section><h2>How good are the picks?</h2><p id="good"></p><div class="big" id="big"></div>
+    <table id="conf"></table><p class="mut" style="margin-top:8px">This season, each game predicted using only earlier results.</p></section>
+  <section><h2 id="lh">Last results</h2><p id="lp"></p><table class="res" id="last" style="margin-top:8px"></table><button id="lm" hidden></button></section>
+  <section><h2>Can it beat the sportsbook?</h2><p id="exp"></p><table id="live" style="margin-top:10px"></table></section>
+  <section><h2>How it works</h2><p>It rates every Division I team on offense and defense, adjusted for who they played. Then it adds shooting, turnovers, rebounding, top players, home court, travel and rest. It does not see injury news, so a star ruled out this afternoon will not show up here.</p><p class="mut" style="margin-top:10px">Made for fun. This is not betting advice.</p></section>
+</div>
+<script>
+const D=/*__DATA__*/null;
+const $=i=>document.getElementById(i), el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e;}, pc=x=>Math.min(99,Math.round(100*x))+"%";
+const now=Date.now(), G=D.games.filter(g=>new Date(g.tip).getTime()>now), W=D.winners;
+const dk=t=>new Date(t).toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric"}), today=dk(now);
+document.querySelector("h1").textContent=G.length&&dk(G[0].tip)===today?"Who wins tonight?":"Who wins next?";
+$("intro").textContent=G.length?"A computer model's pick for each college basketball game, and how sure it is.":"No upcoming games are posted right now. New picks go up every morning.";
+let all=false;
+function games(){const b=$("games");b.textContent="";let d="",box;(all?G:G.slice(0,12)).forEach(g=>{const k=dk(g.tip);if(k!==d){d=k;b.appendChild(el("div","day",k===today?"Today":k));box=el("div","games");b.appendChild(box);}
+  const c=el("div","g"),h=g.p>=.5,w=h?g.home:g.away,l=h?g.away:g.home,p=h?g.p:1-g.p;let hs=Math.round((g.t+g.m)/2),as=Math.round((g.t-g.m)/2);if(hs===as){h?hs++:as++;}
+  const r=el("div","row");r.appendChild(el("b","",w));r.appendChild(el("span","p",pc(p)));c.appendChild(r);const s=el("div","row l");s.appendChild(el("span","",l));s.appendChild(el("span","p",(100-Math.min(99,Math.round(100*p)))+"%"));c.appendChild(s);
+  const bar=el("div","bar"),i=el("i");i.style.width=(100*p)+"%";bar.appendChild(i);c.appendChild(bar);
+  const f=el("div","foot");f.appendChild(el("span","",(p>=.9?"Very likely":p>=.7?"Good chance":p>=.6?"Leaning":"Toss-up")+": "+w+" "+Math.max(hs,as)+"-"+Math.min(hs,as)));f.appendChild(el("span","",new Date(g.tip).toLocaleTimeString("en-US",{hour:"numeric",minute:"2-digit"})+(g.neutral?", neutral court":", at "+g.home)));c.appendChild(f);box.appendChild(c);});
+  const m=$("more");m.hidden=G.length<=12;m.textContent=all?"Show fewer":"Show all "+G.length+" games";}
+$("more").onclick=()=>{all=!all;games();};games();
+const r=W.right/W.n;$("good").textContent="It has picked "+W.right.toLocaleString()+" of "+W.n.toLocaleString()+" winners. That is about the same as always taking the betting favorite, so it knows the game but is not smarter than the oddsmakers.";
+[["a",(100*r).toFixed(1)+"%","model's picks right"],["",(100*D.fav).toFixed(1)+"%","betting favorites right"]].forEach(x=>{const d=el("div",x[0]);d.appendChild(el("strong","",x[1]));d.appendChild(el("span","mut",x[2]));$("big").appendChild(d);});
+{const t=$("conf"),h=el("tr");["When it says","Games","It was right"].forEach(x=>h.appendChild(el("th","",x)));t.appendChild(h);W.conf.forEach(c=>{const q=el("tr");q.appendChild(el("td","",c[0]));q.appendChild(el("td","",c[1].toLocaleString()));const z=el("td");z.appendChild(el("b","",c[1]?Math.round(100*c[2]/c[1])+"%":"n/a"));q.appendChild(z);t.appendChild(q);});}
+const L=W.last,ok=L.filter(x=>x[6]).length;$("lh").textContent="Last results: "+dk(W.last_date+"T12:00:00").replace(/^\w+, /,"");$("lp").textContent="Got "+ok+" of "+L.length+" right.";
+let la=false;const LS=L.slice().sort((a,b)=>a[6]-b[6]||b[5]-a[5]);function last(){const t=$("last");t.textContent="";const h=el("tr");["Final","Pick",""].forEach(x=>h.appendChild(el("th","",x)));t.appendChild(h);(la?LS:LS.slice(0,8)).forEach(x=>{const q=el("tr");q.appendChild(el("td","",x[1]>x[3]?x[0]+" "+x[1]+", "+x[2]+" "+x[3]:x[2]+" "+x[3]+", "+x[0]+" "+x[1]));q.appendChild(el("td","",x[4]+" "+pc(x[5])));q.appendChild(el("td",x[6]?"y":"n",x[6]?"Right":"Wrong"));t.appendChild(q);});const m=$("lm");m.hidden=L.length<=8;m.textContent=la?"Show fewer":"Show all "+L.length;}
+$("lm").onclick=()=>{la=!la;last();};last();
+const E=D.live,n=E.reduce((a,x)=>a+x[1]+x[2],0);$("exp").textContent="Nobody should assume so. I tested 88 common betting angles on past games and none made money. Two rules looked promising, so their picks are saved before each game to see if they hold up. "+(n<300?"It takes about 300 finished picks to judge. So far there are "+n+".":"There are "+n+" finished picks so far.");
+{const t=$("live"),h=el("tr");["Rule being tested","Won","Lost"].forEach(x=>h.appendChild(el("th","",x)));t.appendChild(h);E.forEach(x=>{const q=el("tr");x.forEach(v=>q.appendChild(el("td","",String(v))));t.appendChild(q);});}
+</script>
+</body>
+</html>

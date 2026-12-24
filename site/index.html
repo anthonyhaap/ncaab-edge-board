@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>NCAAB Edge Board</title>
+<title>Who Wins? College Hoops Predictions</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* Layout idea: an arena odds board. Summary strip on top, one dense ranked table below. */
+/* Layout idea: a scoreboard anyone can read. Games first, then how good the picks are, then the experiment. */
 :root{
   --bg:#f2f4f6; --surface:#ffffff; --ink:#16202b; --muted:#5b6876; --rule:#d9dfe5;
   --model:#0b6b5a; --market:#3a4bb0; --warn:#a15c00; --warn-bg:#fdf1dc; --bar:#cfe6e0;
@@ -24,198 +24,72 @@
   --bg:#0f141a; --surface:#171f28; --ink:#e7ecf1; --muted:#93a1af; --rule:#2a3541;
   --model:#46c7aa; --market:#98a4ff; --warn:#f0b35a; --warn-bg:#33270f; --bar:#1f4a41; color-scheme:dark;
 }
-*{box-sizing:border-box}
-html,body{margin:0}
-body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.45}
-.wrap{max-width:1120px;margin:0 auto;padding:24px 16px 48px;display:flex;flex-direction:column;gap:20px}
-header{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:8px 24px;border-bottom:3px solid var(--ink);padding-bottom:10px}
-h1{font-family:var(--display);font-weight:700;font-size:40px;line-height:1;margin:0;letter-spacing:.01em;text-transform:uppercase}
-.slate{font-family:var(--display);font-size:22px;font-weight:600;color:var(--model)}
-.meta{color:var(--muted);font-size:13px}
-h2{font-family:var(--display);font-weight:600;font-size:22px;text-transform:uppercase;letter-spacing:.03em;margin:0 0 8px;text-wrap:balance}
-.notice{background:var(--warn-bg);border-left:4px solid var(--warn);padding:10px 14px;border-radius:2px}
-.notice strong{color:var(--warn)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
-.panel{background:var(--surface);border:1px solid var(--rule);border-radius:4px;padding:14px 16px}
-table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
-th{font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);font-weight:600;text-align:right;padding:6px 6px;border-bottom:1px solid var(--rule);white-space:normal;vertical-align:bottom}
-td{padding:7px 6px;border-bottom:1px solid var(--rule);text-align:right;white-space:nowrap}
-th:first-child,td:first-child,th.l,td.l{text-align:left}
-tr:last-child td{border-bottom:0}
-.small td,.small th{padding:5px 8px;font-size:14px}
-.scroll{overflow-x:auto}
-.board td.match{white-space:normal;min-width:230px}
-.board td{vertical-align:top}
-.team{font-weight:600}
-.why{color:var(--muted);font-size:12px;line-height:1.35;margin-top:3px}
-.at{color:var(--muted);font-size:12px}
-.m{color:var(--model);font-weight:600}
-.k{color:var(--market);font-weight:600}
-.pick{font-weight:600}
-.edge{display:flex;align-items:center;justify-content:flex-end;gap:8px}
-.edge i{display:block;height:8px;background:var(--bar);border-right:3px solid var(--model);border-radius:1px}
-.chip{display:inline-block;font-size:10px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;padding:1px 6px;border-radius:2px;border:1px solid var(--warn);color:var(--warn);margin-left:6px;vertical-align:middle}
-.e60 td:first-child,.e60 th{white-space:normal}
-.e60 td,.e60 th{padding-left:5px;padding-right:5px}
-.none{color:var(--muted)}
-.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
-button{font:inherit;font-size:13px;font-weight:500;padding:5px 12px;border:1px solid var(--rule);background:var(--surface);color:var(--ink);border-radius:3px;cursor:pointer}
-button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-button:focus-visible{outline:2px solid var(--model);outline-offset:2px}
-.foot{color:var(--muted);font-size:13px;max-width:70ch}
-.foot p{margin:0 0 8px}
+*{box-sizing:border-box}html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.5}
+.wrap{max-width:720px;margin:0 auto;padding:20px 16px 48px;display:flex;flex-direction:column;gap:28px}
 nav{display:flex;gap:4px}
 nav a{font-family:var(--display);font-weight:600;font-size:18px;text-transform:uppercase;letter-spacing:.03em;color:var(--muted);text-decoration:none;padding:6px 12px;border-radius:3px;border:1px solid var(--rule);background:var(--surface)}
 nav a[aria-current]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 nav a:focus-visible{outline:2px solid var(--model);outline-offset:2px}
+h1{font-family:var(--display);font-weight:700;font-size:52px;line-height:.95;margin:0 0 8px;text-transform:uppercase;text-wrap:balance}
+h2{font-family:var(--display);font-weight:700;font-size:28px;line-height:1.1;text-transform:uppercase;margin:0 0 4px;text-wrap:balance}
+p{margin:0;max-width:62ch}.mut{color:var(--muted);font-size:14px}
+.day{font-family:var(--display);font-weight:600;font-size:20px;color:var(--model);margin:18px 0 8px}
+.games{display:grid;gap:10px}
+.g{background:var(--surface);border:1px solid var(--rule);border-radius:4px;padding:12px 14px}
+.row{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.row b{font-weight:600}.row.l{color:var(--muted)}
+.p{font-family:var(--display);font-weight:700;font-size:24px;line-height:1.2;font-variant-numeric:tabular-nums}
+.l .p{font-weight:500}
+.bar{height:8px;border-radius:2px;background:var(--rule);margin:8px 0 6px;overflow:hidden;display:flex}
+.bar i{display:block;background:var(--model)}
+.foot{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;color:var(--muted);font-size:13px}
+.big{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+.big div{background:var(--surface);border:1px solid var(--rule);border-radius:4px;padding:12px 14px}
+.big strong{display:block;font-family:var(--display);font-size:46px;line-height:1;font-weight:700}
+.big .a strong{color:var(--model)}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th{text-align:right;font-size:13px;color:var(--muted);font-weight:500;padding:6px 4px;border-bottom:1px solid var(--rule)}
+td{text-align:right;padding:9px 4px;border-bottom:1px solid var(--rule)}th:first-child,td:first-child{text-align:left}
+.res td{font-size:15px}.y{color:var(--model);font-weight:600}.n{color:var(--warn);font-weight:600}
+button{font:inherit;font-size:15px;font-weight:500;padding:9px 16px;border:1px solid var(--rule);background:var(--surface);color:var(--ink);border-radius:3px;cursor:pointer;margin-top:10px}
+button:focus-visible{outline:2px solid var(--model);outline-offset:2px}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <nav><a href="/" aria-current="page">Board</a><a href="/teams">Teams</a></nav>
-  <header>
-    <div><h1>NCAAB Edge Board</h1><div class="slate" id="slate"></div></div>
-    <div class="meta" id="meta"></div>
-  </header>
-
-  <div class="notice"><strong id="vhead"></strong> <span id="verdict"></span> Use this page to study games, not to pick bets.</div>
-
-  <section class="panel">
-    <h2>EDGE60: does any rule beat the book?</h2>
-    <div class="scroll"><table class="small e60" id="e60"></table></div>
-    <div class="scroll"><table class="small" id="e60p" style="margin-top:10px"></table></div>
-    <div class="meta" style="margin-top:8px">★ marks the two promising rules. They were singled out after seeing these results, so expect worse going forward. Backtest columns are pretend one-unit bets at opening lines. Live picks are logged before tipoff at the price on offer and never changed. No rule is proven. Wait for 300 graded live picks.</div>
-  </section>
-
-  <div class="grid">
-    <section class="panel">
-      <h2>Every game this season</h2>
-      <div class="scroll"><table class="small" id="sea"></table></div>
-      <div class="meta" id="seanote" style="margin-top:8px"></div>
-    </section>
-    <section class="panel">
-      <h2>Picks logged before tipoff</h2>
-      <div class="scroll"><table class="small" id="score"></table></div>
-      <div class="meta" id="scorenote" style="margin-top:8px"></div>
-    </section>
-    <section class="panel">
-      <h2>Last season's backtest</h2>
-      <div class="scroll"><table class="small" id="back"></table></div>
-      <div class="meta" id="backnote" style="margin-top:8px"></div>
-    </section>
-  </div>
-
-  <section class="panel">
-    <h2>Next games</h2>
-    <div class="controls">
-      <span class="meta">Sort by</span>
-      <button id="s-edge" aria-pressed="true">Biggest gap</button>
-      <button id="s-time" aria-pressed="false">Tip time</button>
-      <button id="s-win" aria-pressed="false">Model win chance</button>
-    </div>
-    <div class="scroll"><table class="board" id="board"></table></div>
-  </section>
-
-  <div class="foot">
-    <p><strong>How to read it.</strong> Spreads are from the home team's side: -6.5 means the home team is favored by 6.5. The gap is the model's expected home margin plus the line. The pick is the side of the spread the model prefers.</p>
-    <p><strong>Low data</strong> marks games where a team has played two or fewer games this season, so its rating still leans on last year's roster. <strong>Big gap</strong> marks disagreements of 4 points or more. In the backtest those picks did worse, usually because the sportsbook knew something the model did not, such as an injury.</p>
-    <p><strong>Model, version 3.</strong> Combines opponent-adjusted team ratings and team stats, player value carried across transfers, recent absences, form, home court, travel, time zones, altitude, rest and tip time. Matchup and isolation-scoring terms were tested and left out because they did not improve predictions. It does not read injury news: "missed last game" comes from box scores.</p>
-  </div>
+  <nav><a href="/" aria-current="page">Games</a><a href="/teams">Teams</a><a href="/board">Details</a></nav>
+  <header><h1>Who wins tonight?</h1><p id="intro"></p></header>
+  <section><div id="games"></div><button id="more" hidden></button></section>
+  <section><h2>How good are the picks?</h2><p id="good"></p><div class="big" id="big"></div>
+    <table id="conf"></table><p class="mut" style="margin-top:8px">This season, each game predicted using only earlier results.</p></section>
+  <section><h2 id="lh">Last results</h2><p id="lp"></p><table class="res" id="last" style="margin-top:8px"></table><button id="lm" hidden></button></section>
+  <section><h2>Can it beat the sportsbook?</h2><p id="exp"></p><table id="live" style="margin-top:10px"></table></section>
+  <section><h2>How it works</h2><p>It rates every Division I team on offense and defense, adjusted for who they played. Then it adds shooting, turnovers, rebounding, top players, home court, travel and rest. It does not see injury news, so a star ruled out this afternoon will not show up here.</p><p class="mut" style="margin-top:10px">Made for fun. This is not betting advice.</p></section>
 </div>
 <script>
-const D = {"edge60": {"rows": [["Underdogs", 0, 0, 0, 0, true, [0.1401848554252903, 329], [0.06955127861366711, 73]], ["Unders", 0, 0, 0, 0, true, [0.11670570433596945, 765], [0.023254249675781883, 228]], ["Favorites", 0, 0, 0, 0, false, [0.00035852473678715617, 1711], [-0.05991286582192705, 614]], ["Overs", 0, 0, 0, 0, false, [0.029303548577880444, 1316], [-0.023151028116864095, 362]], ["Moneyline favorites", 0, 0, 0, 0, false, [-0.011575131210934104, 322], [-0.034944698610433235, 80]], ["Moneyline underdogs", 0, 0, 0, 0, false, [0.14292942203850253, 206], [0.20047619047619053, 42]]], "open": []}, "slate": {"data_through": "2026-12-22", "season": {"games": 2217, "model_mae": 9.76, "line_mae": 9.32, "fav_pct": 0.7546233649075327, "model_pct": 0.7573297248534056, "rows": [[0, 2217, 1068], [1, 1551, 741], [2, 989, 456], [3, 596, 278], [4, 332, 154]], "months": [["2026-11", 1295, 610], ["2026-12", 922, 458]]}, "games": [{"id": 401920874, "date": "2026-12-23", "tip": "2026-12-23T18:00:00Z", "home": "Wagner", "away": "NJIT", "home_id": 2681, "away_id": 2885, "neutral": false, "m": 4.3, "t": 134.7, "p": 0.649, "gp": 10, "why": ["NJIT: Victor Vanderstraeten 10 ppg", "Wagner: Cam Estevez 11 ppg"], "line": null}, {"id": 401928827, "date": "2026-12-23", "tip": "2026-12-23T19:00:00Z", "home": "Robert Morris", "away": "Ohio", "home_id": 2523, "away_id": 195, "neutral": false, "m": -6.2, "t": 145.2, "p": 0.291, "gp": 10, "why": ["Ohio: Javan Simmons 16 ppg", "Robert Morris: Jalik Dunkley 12 ppg"], "line": null}, {"id": 401920578, "date": "2026-12-23", "tip": "2026-12-23T20:00:00Z", "home": "UConn", "away": "Georgetown", "home_id": 41, "away_id": 46, "neutral": false, "m": 14.6, "t": 150.8, "p": 0.901, "gp": 12, "why": ["Georgetown: Jaland Lowe 17 ppg", "UConn: Braylon Mullins 17 ppg"], "line": null}, {"id": 401929173, "date": "2026-12-23", "tip": "2026-12-23T20:30:00Z", "home": "Boise State", "away": "New Mexico", "home_id": 68, "away_id": 167, "neutral": true, "m": -0.2, "t": 159.2, "p": 0.493, "gp": 12, "why": ["New Mexico: Jake Hall 25 ppg", "Boise State: Dovydas Butka 18 ppg", "Boise State travels 703 miles"], "line": null}, {"id": 401917589, "date": "2026-12-23", "tip": "2026-12-23T23:00:00Z", "home": "Oregon State", "away": "Santa Clara", "home_id": 204, "away_id": 2541, "neutral": true, "m": 1.8, "t": 163.6, "p": 0.562, "gp": 14, "why": ["Santa Clara: Elijah Mahi 12 ppg, Sash Gavalyugov missed last game", "Oregon State: Daniel Freitag 19 ppg", "Oregon State travels 821 miles"], "line": null}, {"id": 401920576, "date": "2026-12-23", "tip": "2026-12-23T23:00:00Z", "home": "Butler", "away": "Marquette", "home_id": 2086, "away_id": 269, "neutral": false, "m": -9.2, "t": 150.4, "p": 0.21, "gp": 13, "why": ["Marquette: Royce Parham 13 ppg", "Butler: Asim Djulovic 16 ppg, Jalen Jackson missed last game"], "line": null}, {"id": 401911194, "date": "2026-12-23", "tip": "2026-12-24T00:00:00Z", "home": "Dayton", "away": "SE Louisiana", "home_id": 2168, "away_id": 2545, "neutral": false, "m": 15.3, "t": 143.7, "p": 0.911, "gp": 13, "why": ["SE Louisiana: Tyler Rolison 16 ppg, Tybo Bailey missed last game", "Dayton: Tristian Ford 12 ppg", "SE Louisiana travels 731 miles"], "line": null}, {"id": 401920577, "date": "2026-12-23", "tip": "2026-12-24T01:00:00Z", "home": "Seton Hall", "away": "St. John's", "home_id": 2550, "away_id": 2599, "neutral": false, "m": -10.0, "t": 139.6, "p": 0.19, "gp": 13, "why": ["St. John's: Keyshawn Hall 20 ppg", "Seton Hall: Elijah Fisher 10 ppg, Simeon Wilcher missed last game"], "line": null}, {"id": 401921738, "date": "2026-12-23", "tip": "2026-12-24T01:00:00Z", "home": "Arizona State", "away": "Idaho", "home_id": 9, "away_id": 70, "neutral": false, "m": 17.9, "t": 148.0, "p": 0.942, "gp": 9, "why": ["Idaho: Kase Wynott 21 ppg, Kase Wynott missed last game", "Arizona State: Paulius Murauskas 26 ppg", "Idaho travels 958 miles", "Idaho has 5 more rest days"], "line": null}, {"id": 401911388, "date": "2026-12-28", "tip": "2026-12-28T22:00:00Z", "home": "Old Dominion", "away": "Charleston Southern", "home_id": 295, "away_id": 2127, "neutral": false, "m": 13.0, "t": 148.5, "p": 0.874, "gp": 12, "why": ["Charleston Southern: Anthony Ruffolo 21 ppg", "Old Dominion: Zacch Wiggins 15 ppg, Jared Turner and Zamoku Weluche-Ume missed last game"], "line": null}, {"id": 401921041, "date": "2026-12-28", "tip": "2026-12-29T00:00:00Z", "home": "Ole Miss", "away": "Jackson State", "home_id": 145, "away_id": 2296, "neutral": false, "m": 32.4, "t": 143.4, "p": 0.998, "gp": 13, "why": ["Jackson State: Mike Williams 14 ppg, DJ Davis missed last game", "Ole Miss: Adam Clark 15 ppg, Santiago Trouet missed last game"], "line": null}, {"id": 401911400, "date": "2026-12-28", "tip": "2026-12-29T00:00:00Z", "home": "Kentucky", "away": "Gardner-Webb", "home_id": 96, "away_id": 2241, "neutral": false, "m": 28.5, "t": 147.1, "p": 0.994, "gp": 11, "why": ["Gardner-Webb: Seth Brown 15 ppg", "Kentucky: Malachi Moreno 16 ppg"], "line": null}, {"id": 401921138, "date": "2026-12-28", "tip": "2026-12-29T00:30:00Z", "home": "Texas Tech", "away": "Mississippi Valley State", "home_id": 2641, "away_id": 2400, "neutral": false, "m": 35.5, "t": 136.9, "p": 0.999, "gp": 12, "why": ["Mississippi Valley State: Tymias Williams 12 ppg", "Texas Tech: Dra Gibbs-Lawhorn 14 ppg", "Mississippi Valley State travels 664 miles", "altitude 3,200 ft"], "line": null}, {"id": 401917946, "date": "2026-12-28", "tip": "2026-12-29T00:30:00Z", "home": "Central Arkansas", "away": "Stetson", "home_id": 2110, "away_id": 56, "neutral": false, "m": 15.0, "t": 155.8, "p": 0.907, "gp": 10, "why": ["Stetson: Magnus Entenmann 14 ppg", "Central Arkansas: Ty Robinson 17 ppg, Harry Beauchamp missed last game", "Stetson travels 774 miles"], "line": null}, {"id": 401906799, "date": "2026-12-28", "tip": "2026-12-29T00:30:00Z", "home": "Mississippi State", "away": "Campbell", "home_id": 344, "away_id": 2097, "neutral": false, "m": 17.2, "t": 155.0, "p": 0.935, "gp": 13, "why": ["Campbell: Lance Waddles 18 ppg", "Mississippi State: Josh Hubbard 18 ppg"], "line": null}, {"id": 401906814, "date": "2026-12-28", "tip": "2026-12-29T01:00:00Z", "home": "Oklahoma", "away": "UL Monroe", "home_id": 201, "away_id": 2433, "neutral": false, "m": 25.8, "t": 145.5, "p": 0.988, "gp": 12, "why": ["UL Monroe: Dayjaun Anderson 18 ppg, Quaran McPherson missed last game", "Oklahoma: Derrion Reid 12 ppg"], "line": null}, {"id": 401922258, "date": "2026-12-28", "tip": "2026-12-29T01:00:00Z", "home": "Tarleton State", "away": "West Florida", "home_id": 2627, "away_id": 2697, "neutral": false, "m": 8.4, "t": 140.7, "p": 0.771, "gp": 10, "why": ["West Florida: DJ Shine 17 ppg", "Tarleton State: Leroy Kelly IV 12 ppg, Trey Harris III and Brett Freeman missed last game", "West Florida travels 660 miles"], "line": null}, {"id": 401921814, "date": "2026-12-28", "tip": "2026-12-29T01:00:00Z", "home": "LSU", "away": "Washington State", "home_id": 99, "away_id": 265, "neutral": false, "m": 19.7, "t": 151.9, "p": 0.959, "gp": 13, "why": ["Washington State: Jaylen Harrell 12 ppg, Sebastian Akins missed last game", "LSU: Donovan Dent 15 ppg", "Washington State travels 1,785 miles"], "line": null}, {"id": 401909749, "date": "2026-12-28", "tip": "2026-12-29T02:00:00Z", "home": "Arizona", "away": "Incarnate Word", "home_id": 12, "away_id": 2916, "neutral": false, "m": 36.5, "t": 152.5, "p": 0.999, "gp": 13, "why": ["Incarnate Word: Godswill Erheriene 13 ppg", "Arizona: Motiejus Krivas 21 ppg, Ivan Kharchenkov missed last game", "Incarnate Word travels 762 miles"], "line": null}, {"id": 401924726, "date": "2026-12-28", "tip": "2026-12-29T03:00:00Z", "home": "Washington", "away": "Cornell", "home_id": 264, "away_id": 172, "neutral": false, "m": 16.2, "t": 161.2, "p": 0.923, "gp": 10, "why": ["Cornell: Mateen Rafiq 12 ppg, Anthony Nimani missed last game", "Washington: LeJuan Watts 18 ppg", "Cornell travels 2,233 miles"], "line": null}]}, "season": {"games": 2217, "model_mae": 9.76, "line_mae": 9.32, "fav_pct": 0.7546233649075327, "model_pct": 0.7573297248534056, "rows": [[0, 2217, 1068], [1, 1551, 741], [2, 989, 456], [3, 596, 278], [4, 332, 154]], "months": [["2026-11", 1295, 610], ["2026-12", 922, 458]]}, "fetched": "2026-12-24T03:37:00Z", "status": {"at": "2026-12-24T03:37:00Z", "lines": 0, "no_line": 0, "failed": 0, "injury_teams": 0}, "buckets": [{"th": 0, "logged": 0, "graded": 0, "wins": 0}, {"th": 1, "logged": 0, "graded": 0, "wins": 0}, {"th": 2, "logged": 0, "graded": 0, "wins": 0}, {"th": 3, "logged": 0, "graded": 0, "wins": 0}, {"th": 4, "logged": 0, "graded": 0, "wins": 0}], "moved": [0, 0], "backtest": {"model_mae": 8.89, "market_mae": 8.77, "games": 883, "rows": [[0, 883, 52.0], [1, 533, 52.3], [2, 287, 54.4], [3, 132, 54.5], [4, 67, 47.8]]}};
-const $ = id => document.getElementById(id);
-const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; };
-const sgn = (x, d=1) => (x > 0 ? "+" : "") + x.toFixed(d);
-const imp = a => a < 0 ? -a / (-a + 100) : 100 / (a + 100);
-const pct = p => (Math.min(0.999, Math.max(0.001, p)) * 100).toFixed(p > 0.995 || p < 0.005 ? 1 : 0) + "%";
-const fmtDate = iso => new Date(iso + "T12:00:00").toLocaleDateString(undefined, {weekday:"long", month:"long", day:"numeric", year:"numeric"});
-const fmtStamp = iso => new Date(iso).toLocaleString(undefined, {month:"short", day:"numeric", hour:"numeric", minute:"2-digit"});
-
-const dates = [...new Set(D.slate.games.map(g => g.date))];
-$("slate").textContent = !dates.length ? "No games this week" : fmtDate(dates[0]) + (dates.length > 1 ? " to " + fmtDate(dates[dates.length-1]) : "");
-$("meta").textContent = "Results through " + fmtDate(D.slate.data_through).replace(/, \d{4}$/, "") + (D.slate.games.some(g => g.line) ? " · DraftKings lines via ESPN, captured " + fmtStamp(D.fetched) : " · Lines not captured for these games yet");
-
-// scorecard
-(function(){
-  const t = $("score"); const h = el("tr");
-  ["Gap of at least", "Picks logged", "Graded", "Won", "Win rate"].forEach(x => h.appendChild(el("th", "", x)));
-  t.appendChild(h);
-  D.buckets.forEach(b => { const r = el("tr");
-    r.appendChild(el("td", "", b.th === 0 ? "Any" : b.th + " pts"));
-    r.appendChild(el("td", "", String(b.logged))); r.appendChild(el("td", "", String(b.graded)));
-    r.appendChild(el("td", "", String(b.wins)));
-    r.appendChild(el("td", b.graded ? "" : "none", b.graded ? (100 * b.wins / b.graded).toFixed(1) + "%" : "n/a"));
-    t.appendChild(r); });
-  const c = D.slate.season_check;
-  $("scorenote").textContent = "Version 3 picks only, each frozen before tipoff. "+(D.moved[0] ? "After the pick, the line moved toward the model in "+D.moved[1]+" of "+D.moved[0]+" graded games that moved. " : "")+"Version 2 went 13-15 on November 15.";
-})();
-(function(){
-  const t = $("back"); const h = el("tr");
-  ["Gap of at least", "Bets", "Win rate"].forEach(x => h.appendChild(el("th", "", x))); t.appendChild(h);
-  D.backtest.rows.forEach(r => { const tr = el("tr");
-    tr.appendChild(el("td", "", r[0] === 0 ? "Any" : r[0] + " pts")); tr.appendChild(el("td", "", String(r[1]))); tr.appendChild(el("td", "", r[2].toFixed(1) + "%"));
-    t.appendChild(tr); });
-  $("backnote").textContent = "2025-26, sample of " + D.backtest.games + " games against the DraftKings closing spread. Average miss on the margin: model " +
-    D.backtest.model_mae + " points, DraftKings " + D.backtest.market_mae + ". Every row's range includes break-even.";
-})();
-
-(function(){
-  const S = D.season, t = $("sea"), h = el("tr"); ["Gap of at least","Bets","Won","Win rate"].forEach(x => h.appendChild(el("th","",x))); t.appendChild(h);
-  S.rows.forEach(r => { const q = el("tr"); [r[0] ? r[0]+" pts" : "Any", r[1], r[2], (100*r[2]/r[1]).toFixed(1)+"%"].forEach(v => q.appendChild(el("td","",String(v)))); t.appendChild(q); });
-  $("seanote").textContent = "Replayed day by day using only earlier results. Break-even at -110 is 52.4%. Average miss on the margin: model "+S.model_mae+" points, betting line "+S.line_mae+". Lines come from ESPN's play-by-play feed.";
-  const a = S.rows[0]; const wr = 100*a[2]/a[1]; $("vhead").textContent = wr < 52.4 ? "Losing to the spread this season." : "Above break-even so far, not proven."; $("verdict").textContent = "Against "+a[1].toLocaleString()+" spreads, the model's side won "+(100*a[2]/a[1]).toFixed(1)+"%. Break-even is 52.4%. It picks "+(100*S.model_pct).toFixed(1)+"% of winners; simply taking the betting favorite picks "+(100*S.fav_pct).toFixed(1)+"%.";
-})();
-
-(function(){
-  const t=$("e60"), h=el("tr"), pc=v=>(v>0?"+":"")+(100*v).toFixed(1)+"%"; ["Rule","Since 2025-26","This season","Live picks","Live W-L"].forEach(x=>h.appendChild(el("th","",x))); t.appendChild(h);
-  D.edge60.rows.forEach(r=>{const q=el("tr"); q.appendChild(el("td",r[5]?"team":"",(r[5]?"★ ":"")+r[0])); [r[6],r[7]].forEach(v=>{const c=el("td",v[0]>0?"m":"none",pc(v[0])); c.appendChild(el("div","at",v[1].toLocaleString()+" bets")); q.appendChild(c);}); q.appendChild(el("td","",String(r[1]))); q.appendChild(el("td","",r[2]+"-"+r[3])); t.appendChild(q);});
-  if(!D.edge60.open.length) return; const p=$("e60p"), g=el("tr"); ["Open pick","Odds","Model chance"].forEach(x=>g.appendChild(el("th","",x))); p.appendChild(g);
-  D.edge60.open.forEach(e=>{const q=el("tr"); const s=e.market==="total"?e.away+" / "+e.home+" "+e.side+" "+e.line:(e.side==="home"?e.home:e.away)+(e.market==="spread"?" "+(e.line>0?"+":"")+e.line:" to win"); [s,(e.odds>0?"+":"")+e.odds,(100*e.p).toFixed(0)+"%"].forEach(v=>q.appendChild(el("td","",v))); p.appendChild(q);});
-})();
-
-// board
-const rows = D.slate.games.map(g => { const L = g.line && g.line.sp !== null ? g.line.sp : null;
-  const edge = L === null ? null : g.m + L;
-  const mk = g.line && g.line.hml !== null && g.line.aml !== null ? imp(g.line.hml) / (imp(g.line.hml) + imp(g.line.aml)) : null;
-  return Object.assign({}, g, {L, edge, mk}); });
-const maxEdge = Math.max(1, ...rows.map(r => r.edge === null ? 0 : Math.abs(r.edge)));
-function draw(mode){
-  const t = $("board"); t.textContent = "";
-  const h = el("tr");
-  [["Tip","l"],["Matchup","l"],["Model spread",""],["DK spread",""],["Gap",""],["Model's side","l"],["Home win% model",""],["Home win% DK",""],["Total model",""],["Total DK",""]]
-    .forEach(([x,c]) => h.appendChild(el("th", c, x)));
-  t.appendChild(h);
-  const s = rows.slice().sort((a,b) => mode === "time" ? a.tip.localeCompare(b.tip)
-    : mode === "win" ? Math.max(b.p,1-b.p) - Math.max(a.p,1-a.p)
-    : (b.edge === null ? -1 : Math.abs(b.edge)) - (a.edge === null ? -1 : Math.abs(a.edge)));
-  s.forEach(g => { const r = el("tr");
-    r.appendChild(el("td", "l", new Date(g.tip).toLocaleString(undefined, {weekday:"short", hour:"numeric", minute:"2-digit"})));
-    const m = el("td", "l match"); m.appendChild(el("span", "", g.away + " ")); m.appendChild(el("span", "at", g.neutral ? "vs " : "at "));
-    m.appendChild(el("span", "team", g.home)); if (g.why && g.why.length) { const y = el("div","why"); g.why.forEach(w => y.appendChild(el("div","",w))); m.whyEl = y; } if (g.gp <= 2) m.appendChild(el("span", "chip", "Low data"));
-    if (m.whyEl) m.appendChild(m.whyEl);
-    r.appendChild(m);
-    r.appendChild(el("td", "m", sgn(-g.m)));
-    r.appendChild(el("td", g.L === null ? "none" : "k", g.L === null ? "no line" : sgn(g.L)));
-    const e = el("td"); if (g.edge === null) { e.className = "none"; e.textContent = "n/a"; } else {
-      const w = el("div", "edge"); const bar = el("i"); bar.style.width = Math.round(60 * Math.abs(g.edge) / maxEdge) + "px";
-      w.appendChild(bar); w.appendChild(el("span", "", Math.abs(g.edge).toFixed(1))); e.appendChild(w); }
-    r.appendChild(e);
-    const p = el("td", "l"); if (g.edge === null) { p.className = "l none"; p.textContent = "n/a"; } else {
-      p.appendChild(el("span", "pick", g.edge > 0 ? g.home + " " + sgn(g.L) : g.away + " " + sgn(-g.L)));
-      if (Math.abs(g.edge) >= 4) p.appendChild(el("span", "chip", "Big gap")); }
-    r.appendChild(p);
-    r.appendChild(el("td", "m", pct(g.p)));
-    r.appendChild(el("td", g.mk === null ? "none" : "k", g.mk === null ? "n/a" : pct(g.mk)));
-    r.appendChild(el("td", "m", g.t.toFixed(1)));
-    r.appendChild(el("td", g.line && g.line.tot !== null ? "k" : "none", g.line && g.line.tot !== null ? g.line.tot.toFixed(1) : "n/a"));
-    t.appendChild(r); });
-  [["s-edge","edge"],["s-time","time"],["s-win","win"]].forEach(([id,k]) => $(id).setAttribute("aria-pressed", String(k === mode)));
-}
-$("s-edge").addEventListener("click", () => draw("edge"));
-$("s-time").addEventListener("click", () => draw("time"));
-$("s-win").addEventListener("click", () => draw("win"));
-draw(D.slate.games.some(g => g.line) ? "edge" : "time");
+const D={"games":[{"id":401911388,"date":"2026-12-28","tip":"2026-12-28T22:00:00Z","home":"Old Dominion","away":"Charleston Southern","home_id":295,"away_id":2127,"neutral":false,"m":13.0,"t":148.5,"p":0.874,"gp":12},{"id":401911400,"date":"2026-12-28","tip":"2026-12-29T00:00:00Z","home":"Kentucky","away":"Gardner-Webb","home_id":96,"away_id":2241,"neutral":false,"m":28.5,"t":147.1,"p":0.994,"gp":11},{"id":401921041,"date":"2026-12-28","tip":"2026-12-29T00:00:00Z","home":"Ole Miss","away":"Jackson State","home_id":145,"away_id":2296,"neutral":false,"m":32.4,"t":143.4,"p":0.998,"gp":13},{"id":401906799,"date":"2026-12-28","tip":"2026-12-29T00:30:00Z","home":"Mississippi State","away":"Campbell","home_id":344,"away_id":2097,"neutral":false,"m":17.2,"t":155.0,"p":0.935,"gp":13},{"id":401917946,"date":"2026-12-28","tip":"2026-12-29T00:30:00Z","home":"Central Arkansas","away":"Stetson","home_id":2110,"away_id":56,"neutral":false,"m":15.1,"t":155.8,"p":0.907,"gp":10},{"id":401921138,"date":"2026-12-28","tip":"2026-12-29T00:30:00Z","home":"Texas Tech","away":"Mississippi Valley State","home_id":2641,"away_id":2400,"neutral":false,"m":35.5,"t":136.9,"p":0.999,"gp":12},{"id":401906814,"date":"2026-12-28","tip":"2026-12-29T01:00:00Z","home":"Oklahoma","away":"UL Monroe","home_id":201,"away_id":2433,"neutral":false,"m":25.8,"t":145.5,"p":0.988,"gp":12},{"id":401921814,"date":"2026-12-28","tip":"2026-12-29T01:00:00Z","home":"LSU","away":"Washington State","home_id":99,"away_id":265,"neutral":false,"m":19.8,"t":151.9,"p":0.959,"gp":13},{"id":401922258,"date":"2026-12-28","tip":"2026-12-29T01:00:00Z","home":"Tarleton State","away":"West Florida","home_id":2627,"away_id":2697,"neutral":false,"m":8.4,"t":140.7,"p":0.771,"gp":10},{"id":401909749,"date":"2026-12-28","tip":"2026-12-29T02:00:00Z","home":"Arizona","away":"Incarnate Word","home_id":12,"away_id":2916,"neutral":false,"m":36.5,"t":152.5,"p":0.999,"gp":13},{"id":401924726,"date":"2026-12-28","tip":"2026-12-29T03:00:00Z","home":"Washington","away":"Cornell","home_id":264,"away_id":172,"neutral":false,"m":16.2,"t":161.2,"p":0.923,"gp":10}],"winners":{"n":2224,"right":1683,"conf":[["90% or more",733,706],["80 to 89%",350,286],["70 to 79%",326,230],["60 to 69%",383,223],["Close to a coin flip",432,238]],"last_date":"2026-12-22","last":[["Charleston Southern",78,"IU Indianapolis",98,"IU Indianapolis",0.698,true],["Coastal Carolina",80,"William & Mary",88,"William & Mary",0.794,true],["Western Kentucky",93,"Tulane",88,"Western Kentucky",0.827,true],["Towson",48,"UCF",83,"UCF",0.836,true],["Sacred Heart",66,"Kentucky",91,"Kentucky",0.992,true],["Alabama A&M",42,"NC State",88,"NC State",0.996,true],["Fairfield",70,"New Hampshire",66,"Fairfield",0.532,true],["Texas Southern",83,"Rice",79,"Rice",0.888,false],["Colgate",61,"Clemson",72,"Clemson",0.918,true],["UT Martin",79,"Davidson",98,"Davidson",0.805,true],["Jackson State",52,"Louisiana Tech",65,"Louisiana Tech",0.887,true],["North Dakota",58,"Colorado",106,"Colorado",0.968,true],["Coppin State",57,"James Madison",70,"James Madison",0.969,true],["Cal State Bakersfield",72,"San Diego",76,"San Diego",0.769,true],["Mississippi Valley State",55,"Ohio State",74,"Ohio State",0.998,true],["Southern Miss",56,"Ole Miss",85,"Ole Miss",0.985,true],["Stony Brook",71,"Brown",78,"Stony Brook",0.702,false],["North Carolina Central",62,"South Carolina",98,"South Carolina",0.982,true],["Presbyterian",76,"Wake Forest",94,"Wake Forest",0.951,true],["Binghamton",44,"Syracuse",92,"Syracuse",0.991,true],["UC Riverside",50,"UCLA",82,"UCLA",0.994,true],["Maryland Eastern Shore",50,"Liberty",97,"Liberty",0.988,true],["Portland",83,"Long Beach State",75,"Long Beach State",0.649,false],["Long Island University",49,"San Diego State",86,"San Diego State",0.993,true],["Louisiana",66,"LSU",83,"LSU",0.992,true],["Northeastern",57,"California",73,"California",0.941,true],["Wyoming",67,"Loyola Marymount",71,"Wyoming",0.757,false],["Oakland",57,"Michigan State",100,"Michigan State",0.986,true],["Norfolk State",73,"Drexel",77,"Drexel",0.786,true],["Bethune-Cookman",73,"Florida State",76,"Florida State",0.957,true],["Indiana State",61,"Kansas",91,"Kansas",0.998,true],["Buffalo",59,"Rhode Island",67,"Rhode Island",0.746,true],["North Carolina A&T",70,"Charlotte",89,"Charlotte",0.895,true],["American University",57,"Pennsylvania",73,"Pennsylvania",0.675,true],["Western Carolina",84,"Wofford",72,"Western Carolina",0.58,true],["Providence",64,"Villanova",73,"Villanova",0.561,true],["Longwood",74,"Georgia Tech",84,"Georgia Tech",0.746,true],["Stonehill",55,"Boston College",57,"Boston College",0.973,true],["Fairleigh Dickinson",61,"Indiana",92,"Indiana",0.999,true],["Marist",55,"Cincinnati",73,"Cincinnati",0.994,true],["Central Michigan",57,"Arkansas",88,"Arkansas",0.992,true],["Wright State",61,"Miami (OH)",70,"Miami (OH)",0.681,true],["Samford",78,"Chattanooga",74,"Chattanooga",0.508,false],["Saint Joseph's",66,"Penn State",55,"Saint Joseph's",0.546,true],["Morgan State",71,"VCU",100,"VCU",0.998,true],["Elon",73,"Radford",77,"Radford",0.509,true],["Bryant",63,"George Mason",77,"George Mason",0.929,true],["UC Santa Barbara",56,"Fresno State",68,"UC Santa Barbara",0.67,false],["Temple",78,"Princeton",67,"Princeton",0.592,false],["Furman",84,"East Tennessee State",86,"East Tennessee State",0.515,true],["South Florida",86,"Charleston",81,"South Florida",0.648,true],["Southern Illinois",70,"Drake",79,"Drake",0.548,true],["UC San Diego",67,"San Jos\u00e9 State",83,"San Jos\u00e9 State",0.833,true],["Mercer",86,"Tennessee Tech",95,"Tennessee Tech",0.891,true],["Chicago State",48,"Missouri",71,"Missouri",0.993,true],["Purdue Fort Wayne",40,"Wisconsin",71,"Wisconsin",0.99,true],["Canisius",44,"DePaul",81,"DePaul",0.999,true],["UMBC",54,"Grand Canyon",94,"Grand Canyon",0.996,true],["Little Rock",67,"Memphis",102,"Memphis",0.931,true],["Houston Christian",79,"TCU",99,"TCU",0.966,true],["St. Thomas",59,"Stanford",72,"Stanford",0.836,true],["Creighton",65,"Xavier",71,"Xavier",0.675,true],["Lehigh",59,"Auburn",90,"Auburn",0.995,true],["Oklahoma",51,"SMU",73,"SMU",0.655,true],["Evansville",75,"Valparaiso",82,"Valparaiso",0.799,true],["La Salle",49,"BYU",78,"BYU",0.995,true],["Harvard",72,"Saint Mary's",87,"Saint Mary's",0.978,true],["Southern Utah",58,"Utah",68,"Utah",0.915,true],["North Dakota State",74,"Cal State Northridge",90,"Cal State Northridge",0.735,true],["Cal Poly",89,"UNLV",92,"UNLV",0.814,true],["Pacific",83,"Sacramento State",75,"Sacramento State",0.53,false],["UC Davis",71,"Seattle U",85,"Seattle U",0.912,true],["Western Michigan",62,"USC",82,"USC",0.975,true],["Washington State",65,"Eastern Washington",59,"Washington State",0.645,true],["Alabama State",67,"Hawai'i",79,"Hawai'i",0.971,true]]},"fav":0.7546233649075327,"live":[["Underdogs against the spread",0,0],["Low-scoring games (unders)",0,0]]};
+const $=i=>document.getElementById(i), el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e;}, pc=x=>Math.min(99,Math.round(100*x))+"%";
+const now=Date.now(), G=D.games.filter(g=>new Date(g.tip).getTime()>now), W=D.winners;
+const dk=t=>new Date(t).toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric"}), today=dk(now);
+document.querySelector("h1").textContent=G.length&&dk(G[0].tip)===today?"Who wins tonight?":"Who wins next?";
+$("intro").textContent=G.length?"A computer model's pick for each college basketball game, and how sure it is.":"No upcoming games are posted right now. New picks go up every morning.";
+let all=false;
+function games(){const b=$("games");b.textContent="";let d="",box;(all?G:G.slice(0,12)).forEach(g=>{const k=dk(g.tip);if(k!==d){d=k;b.appendChild(el("div","day",k===today?"Today":k));box=el("div","games");b.appendChild(box);}
+  const c=el("div","g"),h=g.p>=.5,w=h?g.home:g.away,l=h?g.away:g.home,p=h?g.p:1-g.p;let hs=Math.round((g.t+g.m)/2),as=Math.round((g.t-g.m)/2);if(hs===as){h?hs++:as++;}
+  const r=el("div","row");r.appendChild(el("b","",w));r.appendChild(el("span","p",pc(p)));c.appendChild(r);const s=el("div","row l");s.appendChild(el("span","",l));s.appendChild(el("span","p",(100-Math.min(99,Math.round(100*p)))+"%"));c.appendChild(s);
+  const bar=el("div","bar"),i=el("i");i.style.width=(100*p)+"%";bar.appendChild(i);c.appendChild(bar);
+  const f=el("div","foot");f.appendChild(el("span","",(p>=.9?"Very likely":p>=.7?"Good chance":p>=.6?"Leaning":"Toss-up")+": "+w+" "+Math.max(hs,as)+"-"+Math.min(hs,as)));f.appendChild(el("span","",new Date(g.tip).toLocaleTimeString("en-US",{hour:"numeric",minute:"2-digit"})+(g.neutral?", neutral court":", at "+g.home)));c.appendChild(f);box.appendChild(c);});
+  const m=$("more");m.hidden=G.length<=12;m.textContent=all?"Show fewer":"Show all "+G.length+" games";}
+$("more").onclick=()=>{all=!all;games();};games();
+const r=W.right/W.n;$("good").textContent="It has picked "+W.right.toLocaleString()+" of "+W.n.toLocaleString()+" winners. That is about the same as always taking the betting favorite, so it knows the game but is not smarter than the oddsmakers.";
+[["a",(100*r).toFixed(1)+"%","model's picks right"],["",(100*D.fav).toFixed(1)+"%","betting favorites right"]].forEach(x=>{const d=el("div",x[0]);d.appendChild(el("strong","",x[1]));d.appendChild(el("span","mut",x[2]));$("big").appendChild(d);});
+{const t=$("conf"),h=el("tr");["When it says","Games","It was right"].forEach(x=>h.appendChild(el("th","",x)));t.appendChild(h);W.conf.forEach(c=>{const q=el("tr");q.appendChild(el("td","",c[0]));q.appendChild(el("td","",c[1].toLocaleString()));const z=el("td");z.appendChild(el("b","",c[1]?Math.round(100*c[2]/c[1])+"%":"n/a"));q.appendChild(z);t.appendChild(q);});}
+const L=W.last,ok=L.filter(x=>x[6]).length;$("lh").textContent="Last results: "+dk(W.last_date+"T12:00:00").replace(/^\w+, /,"");$("lp").textContent="Got "+ok+" of "+L.length+" right.";
+let la=false;const LS=L.slice().sort((a,b)=>a[6]-b[6]||b[5]-a[5]);function last(){const t=$("last");t.textContent="";const h=el("tr");["Final","Pick",""].forEach(x=>h.appendChild(el("th","",x)));t.appendChild(h);(la?LS:LS.slice(0,8)).forEach(x=>{const q=el("tr");q.appendChild(el("td","",x[1]>x[3]?x[0]+" "+x[1]+", "+x[2]+" "+x[3]:x[2]+" "+x[3]+", "+x[0]+" "+x[1]));q.appendChild(el("td","",x[4]+" "+pc(x[5])));q.appendChild(el("td",x[6]?"y":"n",x[6]?"Right":"Wrong"));t.appendChild(q);});const m=$("lm");m.hidden=L.length<=8;m.textContent=la?"Show fewer":"Show all "+L.length;}
+$("lm").onclick=()=>{la=!la;last();};last();
+const E=D.live,n=E.reduce((a,x)=>a+x[1]+x[2],0);$("exp").textContent="Nobody should assume so. I tested 88 common betting angles on past games and none made money. Two rules looked promising, so their picks are saved before each game to see if they hold up. "+(n<300?"It takes about 300 finished picks to judge. So far there are "+n+".":"There are "+n+" finished picks so far.");
+{const t=$("live"),h=el("tr");["Rule being tested","Won","Lost"].forEach(x=>h.appendChild(el("th","",x)));t.appendChild(h);E.forEach(x=>{const q=el("tr");x.forEach(v=>q.appendChild(el("td","",String(v))));t.appendChild(q);});}
 </script>
 </body>
 </html>

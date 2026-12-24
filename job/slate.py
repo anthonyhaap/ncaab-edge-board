@@ -21,5 +21,8 @@ for r in F[~pl&F.date.dt.strftime('%Y-%m-%d').isin(ds)].sort_values('tip').itert
     if abs(r.rest_h-r.rest_a)>=3: k.append(f"{r.home_location if r.rest_h>r.rest_a else r.away_location} has {abs(int(r.rest_h-r.rest_a))} more rest days")
     if r.climb_a>=2.5: k.append(f"altitude {r.alt:,.0f} ft")
     g.append(dict(id=int(r.game_id),date=str(r.date.date()),tip=r.tip.strftime('%Y-%m-%dT%H:%M:00Z'),home=r.home_location,away=r.away_location,home_id=int(z.home_id),away_id=int(z.away_id),neutral=bool(r.neutral),m=round(float(r.m3),1),t=round(float(r.t3),1),p=round(float(r.p3),3),gp=int(min(r.gp_h,r.gp_a)),why=k))
-json.dump(dict(data_through=str(cur.date.max().date()),season=season,games=g),open('data/slate.json','w'),indent=1)
+ok=(cur.m3>0)==(cur.margin>0);cp=cur.p3.where(cur.p3>=.5,1-cur.p3);last=cur[cur.date==cur.date.max()].sort_values('tip')
+win=dict(n=len(cur),right=int(ok.sum()),conf=[[lab,int(k.sum()),int(ok[k].sum())] for lab,lo,hi in(('90% or more',.9,1.01),('80 to 89%',.8,.9),('70 to 79%',.7,.8),('60 to 69%',.6,.7),('Close to a coin flip',.5,.6)) for k in [(cp>=lo)&(cp<hi)]],last_date=str(cur.date.max().date()),
+  last=[[r.away_location,int(r.pts_a),r.home_location,int(r.pts_h),r.home_location if r.m3>0 else r.away_location,round(float(max(r.p3,1-r.p3)),3),bool((r.m3>0)==(r.margin>0))] for r in last.itertuples()])
+json.dump(dict(winners=win,data_through=str(cur.date.max().date()),season=season,games=g),open('data/slate.json','w'),indent=1)
 fin={int(r.game_id):[int(r.pts_h),int(r.pts_a)] for r in cur.itertuples()};json.dump(fin,open(f'{W}/finals.json','w'));print('slate',len(g),'games; results through',cur.date.max().date())
