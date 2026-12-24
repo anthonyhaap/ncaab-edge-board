@@ -1,2 +1,6 @@
 work/
 __pycache__/
+edge60/data/*.parquet
+!edge60/data/odds.parquet
+edge60/data/run.json
+edge60/data/feature_sets.json

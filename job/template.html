@@ -92,6 +92,13 @@ button:focus-visible{outline:2px solid var(--model);outline-offset:2px}
   </div>
 
   <section class="panel">
+    <h2>EDGE60 paper test</h2>
+    <div class="scroll"><table class="small" id="e60"></table></div>
+    <div class="scroll"><table class="small" id="e60p" style="margin-top:10px"></table></div>
+    <div class="meta" style="margin-top:8px">Pretend one-unit bets, logged before tipoff from December 24, 2026 and never changed. Underdogs and unders looked promising in backtests at opening lines. The rest are tracked for comparison. No rule is proven, and none means much before 300 graded picks.</div>
+  </section>
+
+  <section class="panel">
     <h2>Next games</h2>
     <div class="controls">
       <span class="meta">Sort by</span>
@@ -151,6 +158,13 @@ $("meta").textContent = "Results through " + fmtDate(D.slate.data_through).repla
   S.rows.forEach(r => { const q = el("tr"); [r[0] ? r[0]+" pts" : "Any", r[1], r[2], (100*r[2]/r[1]).toFixed(1)+"%"].forEach(v => q.appendChild(el("td","",String(v)))); t.appendChild(q); });
   $("seanote").textContent = "Replayed day by day using only earlier results. Break-even at -110 is 52.4%. Average miss on the margin: model "+S.model_mae+" points, betting line "+S.line_mae+". Lines come from ESPN's play-by-play feed.";
   const a = S.rows[0]; const wr = 100*a[2]/a[1]; $("vhead").textContent = wr < 52.4 ? "Losing to the spread this season." : "Above break-even so far, not proven."; $("verdict").textContent = "Against "+a[1].toLocaleString()+" spreads, the model's side won "+(100*a[2]/a[1]).toFixed(1)+"%. Break-even is 52.4%. It picks "+(100*S.model_pct).toFixed(1)+"% of winners; simply taking the betting favorite picks "+(100*S.fav_pct).toFixed(1)+"%.";
+})();
+
+(function(){
+  const t=$("e60"), h=el("tr"); ["Rule","Logged","Won","Lost","Units"].forEach(x=>h.appendChild(el("th","",x))); t.appendChild(h);
+  D.edge60.rows.forEach(r=>{const q=el("tr"),a=el("td","",r[0]); if(r[5]) a.appendChild(el("span","chip","Promising")); q.appendChild(a); [r[1],r[2],r[3],(r[4]>0?"+":"")+r[4].toFixed(2)].forEach(v=>q.appendChild(el("td","",String(v)))); t.appendChild(q);});
+  if(!D.edge60.open.length) return; const p=$("e60p"), g=el("tr"); ["Open pick","Odds","Model chance"].forEach(x=>g.appendChild(el("th","",x))); p.appendChild(g);
+  D.edge60.open.forEach(e=>{const q=el("tr"); const s=e.market==="total"?e.away+" / "+e.home+" "+e.side+" "+e.line:(e.side==="home"?e.home:e.away)+(e.market==="spread"?" "+(e.line>0?"+":"")+e.line:" to win"); [s,(e.odds>0?"+":"")+e.odds,(100*e.p).toFixed(0)+"%"].forEach(v=>q.appendChild(el("td","",v))); p.appendChild(q);});
 })();
 
 // board

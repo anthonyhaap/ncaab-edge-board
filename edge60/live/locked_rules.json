@@ -1,0 +1,53 @@
+{
+ "version": "EDGE60-1.0.0-open",
+ "locked": "2026-12-23",
+ "odds_range": [
+  -150,
+  200
+ ],
+ "note": "Frozen before the first prospective pick. Do not edit; add a new version instead.",
+ "rules": [
+  {
+   "model": "EDGE-S1",
+   "market": "spread",
+   "candidate": "E_ridge",
+   "ev_threshold": 0.03,
+   "status": "Inconclusive"
+  },
+  {
+   "model": "EDGE-M1",
+   "market": "moneyline",
+   "candidate": "E_logistic",
+   "ev_threshold": 0.02,
+   "status": "Rejected"
+  },
+  {
+   "model": "EDGE-T1",
+   "market": "total",
+   "candidate": "E_ridge",
+   "ev_threshold": 0.02,
+   "status": "Inconclusive"
+  },
+  {
+   "model": "EDGE-S2",
+   "market": "spread",
+   "candidate": "C_matchup",
+   "ev_threshold": 0.05,
+   "status": "Promising"
+  },
+  {
+   "model": "EDGE-T2",
+   "market": "total",
+   "candidate": "E_logistic",
+   "ev_threshold": 0.05,
+   "status": "Promising"
+  },
+  {
+   "model": "EDGE-M2",
+   "market": "moneyline",
+   "candidate": "C_matchup",
+   "ev_threshold": 0.07,
+   "status": "Insufficient data"
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+version: EDGE60-1.0.0
+seed: 60
+odds_range: [-150, 200]
+ev_thresholds: [0.02, 0.03, 0.05, 0.07, 0.10]
+min_dev_selections: 300
+bootstrap_reps: 2000
+simulations: 10000
+timing:
+  close: {first_oos: 2022, dev: [2022, 2023, 2024, 2025], check: 2026, current: 2027}
+  open:  {first_oos: 2024, dev: [2024, 2025], check: 2026, current: 2027}
+discovery: {discover: [2021, 2022, 2023], confirm: [2024, 2025, 2026], current: 2027, min_n: 200, fdr: 0.10}
+targets: {roi: 0.03, ideal_roi: 0.08, min_n: 300, preferred_n: 1000}
