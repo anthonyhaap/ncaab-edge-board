@@ -11,7 +11,7 @@ def star(t):
     s=q.groupby('pid').agg(p=('pts','sum'),mn=('min','sum'),g=('game_id','nunique'),nm=('name','last'),lg=('date','max'));k=s[s.g>=max(3,.3*n)].sort_values('p',ascending=False)
     if not len(k): return None
     r=k.iloc[0];o=s[(s.mn/s.g>=18)&(s.g>=.4*n)&(s.lg<q.date.max())];return dict(n=r.nm,ppg=r.p/r.g,out=list(o.nm))
-g=[]
+g=[];have=set(F[~pl].date.dt.strftime('%Y-%m-%d'));ds=[d for d in ds if d in have][:2]   # next two days with games
 for r in F[~pl&F.date.dt.strftime('%Y-%m-%d').isin(ds)].sort_values('tip').itertuples():
     z=GG.loc[r.game_id];k=[]
     for nm,t in((r.away_location,z.away_id),(r.home_location,z.home_id)):
