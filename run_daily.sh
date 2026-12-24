@@ -12,5 +12,6 @@ python3 model/prep.py $W/raw $W/raw $W $DAYS
 python3 model/features.py $W
 python3 model/predict.py $W
 python3 job/slate.py $W $DAYS
+python3 job/teams.py $W
 python3 edge60/live/predict.py $W
 python3 job/lines.py $W/finals.json

@@ -64,10 +64,15 @@ button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:v
 button:focus-visible{outline:2px solid var(--model);outline-offset:2px}
 .foot{color:var(--muted);font-size:13px;max-width:70ch}
 .foot p{margin:0 0 8px}
+nav{display:flex;gap:4px}
+nav a{font-family:var(--display);font-weight:600;font-size:18px;text-transform:uppercase;letter-spacing:.03em;color:var(--muted);text-decoration:none;padding:6px 12px;border-radius:3px;border:1px solid var(--rule);background:var(--surface)}
+nav a[aria-current]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+nav a:focus-visible{outline:2px solid var(--model);outline-offset:2px}
 </style>
 </head>
 <body>
 <div class="wrap">
+  <nav><a href="/" aria-current="page">Board</a><a href="/teams">Teams</a></nav>
   <header>
     <div><h1>NCAAB Edge Board</h1><div class="slate" id="slate"></div></div>
     <div class="meta" id="meta"></div>

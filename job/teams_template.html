@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Teams vs the Model</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: an arena odds board. Summary strip on top, one dense ranked table below. */
+:root{
+  --bg:#f2f4f6; --surface:#ffffff; --ink:#16202b; --muted:#5b6876; --rule:#d9dfe5;
+  --model:#0b6b5a; --market:#3a4bb0; --warn:#a15c00; --warn-bg:#fdf1dc; --bar:#cfe6e0;
+  --display:"Barlow Condensed","Arial Narrow",sans-serif; --body:"IBM Plex Sans",system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0f141a; --surface:#171f28; --ink:#e7ecf1; --muted:#93a1af; --rule:#2a3541;
+    --model:#46c7aa; --market:#98a4ff; --warn:#f0b35a; --warn-bg:#33270f; --bar:#1f4a41; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0f141a; --surface:#171f28; --ink:#e7ecf1; --muted:#93a1af; --rule:#2a3541;
+  --model:#46c7aa; --market:#98a4ff; --warn:#f0b35a; --warn-bg:#33270f; --bar:#1f4a41; color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.45}
+.wrap{max-width:1120px;margin:0 auto;padding:24px 16px 48px;display:flex;flex-direction:column;gap:20px}
+header{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:8px 24px;border-bottom:3px solid var(--ink);padding-bottom:10px}
+h1{font-family:var(--display);font-weight:700;font-size:40px;line-height:1;margin:0;letter-spacing:.01em;text-transform:uppercase}
+.slate{font-family:var(--display);font-size:22px;font-weight:600;color:var(--model)}
+.meta{color:var(--muted);font-size:13px}
+h2{font-family:var(--display);font-weight:600;font-size:22px;text-transform:uppercase;letter-spacing:.03em;margin:0 0 8px;text-wrap:balance}
+.notice{background:var(--warn-bg);border-left:4px solid var(--warn);padding:10px 14px;border-radius:2px}
+.notice strong{color:var(--warn)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.panel{background:var(--surface);border:1px solid var(--rule);border-radius:4px;padding:14px 16px}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th{font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);font-weight:600;text-align:right;padding:6px 6px;border-bottom:1px solid var(--rule);white-space:normal;vertical-align:bottom}
+td{padding:7px 6px;border-bottom:1px solid var(--rule);text-align:right;white-space:nowrap}
+th:first-child,td:first-child,th.l,td.l{text-align:left}
+tr:last-child td{border-bottom:0}
+.small td,.small th{padding:5px 8px;font-size:14px}
+.scroll{overflow-x:auto}
+.board td.match{white-space:normal;min-width:230px}
+.board td{vertical-align:top}
+.team{font-weight:600}
+.why{color:var(--muted);font-size:12px;line-height:1.35;margin-top:3px}
+.at{color:var(--muted);font-size:12px}
+.m{color:var(--model);font-weight:600}
+.k{color:var(--market);font-weight:600}
+.pick{font-weight:600}
+.edge{display:flex;align-items:center;justify-content:flex-end;gap:8px}
+.edge i{display:block;height:8px;background:var(--bar);border-right:3px solid var(--model);border-radius:1px}
+.chip{display:inline-block;font-size:10px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;padding:1px 6px;border-radius:2px;border:1px solid var(--warn);color:var(--warn);margin-left:6px;vertical-align:middle}
+.e60 td:first-child,.e60 th{white-space:normal}
+.e60 td,.e60 th{padding-left:5px;padding-right:5px}
+.none{color:var(--muted)}
+.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
+button{font:inherit;font-size:13px;font-weight:500;padding:5px 12px;border:1px solid var(--rule);background:var(--surface);color:var(--ink);border-radius:3px;cursor:pointer}
+button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+button:focus-visible{outline:2px solid var(--model);outline-offset:2px}
+.foot{color:var(--muted);font-size:13px;max-width:70ch}
+.foot p{margin:0 0 8px}
+nav{display:flex;gap:4px}
+nav a{font-family:var(--display);font-weight:600;font-size:18px;text-transform:uppercase;letter-spacing:.03em;color:var(--muted);text-decoration:none;padding:6px 12px;border-radius:3px;border:1px solid var(--rule);background:var(--surface)}
+nav a[aria-current]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+nav a:focus-visible{outline:2px solid var(--model);outline-offset:2px}
+input,select{font:inherit;font-size:16px;padding:7px 10px;border:1px solid var(--rule);background:var(--surface);color:var(--ink);border-radius:3px;min-width:0}
+.filters{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px}
+input:focus-visible,select:focus-visible,.tb:focus-visible{outline:2px solid var(--model);outline-offset:2px}
+#t td,#t th{padding:8px 5px}
+#t td:first-child{white-space:normal}
+.tb{all:unset;cursor:pointer;font-weight:600;text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:3px}
+.sub{display:block;color:var(--muted);font-size:12px}
+.pct{font-weight:600}
+.log{background:var(--bg)}
+.log td{padding:8px!important;white-space:normal!important}
+.log table td,.log table th{padding:5px 4px!important;font-size:13px}
+.dots{letter-spacing:2px}
+.neg{color:var(--warn)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav><a href="/">Board</a><a href="/teams" aria-current="page">Teams</a></nav>
+  <header><div><h1>Teams vs the Model</h1><div class="slate" id="through"></div></div></header>
+  <div class="notice"><strong>This looks back, not ahead.</strong> <span id="luck"></span> In five past seasons, teams that beat the model in 9 or more of their first 12 games beat it only 50% of the time over the next 10, and covered 49%.</div>
+  <section class="panel">
+    <h2>Who is beating the model</h2>
+    <div class="filters"><input id="q" type="search" placeholder="Find a team" aria-label="Find a team"><select id="c" aria-label="Conference"></select></div>
+    <div class="controls"><button id="s-hi" aria-pressed="true">Most</button><button id="s-lo" aria-pressed="false">Least</button><button id="s-avg" aria-pressed="false">Biggest margin</button><button id="s-cov" aria-pressed="false">Covering</button></div>
+    <div class="scroll"><table id="t"></table></div>
+    <div class="controls" style="margin-top:10px"><button id="more">Show all</button><span class="meta" id="count"></span></div>
+  </section>
+  <div class="foot"><p><strong>Beat the model</strong> means the team finished better than the model's predicted margin. A team can lose the game and still beat the model.</p><p><strong>Average gap</strong> is how many points better or worse than predicted, per game. <strong>Spread</strong> is the team's record against the betting line. Pushes are left out.</p><p>Tap a team for its game log. Only games between two Division I teams count.</p></div>
+</div>
+<script>
+const D=/*__DATA__*/null;
+const $=i=>document.getElementById(i), el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e;}, sg=x=>(x>0?"+":"")+x.toFixed(1);
+$("through").textContent="Results through "+D.through;
+$("luck").textContent=D.hot+" of "+D.n+" teams have beaten the model in at least 75% of their games. Coin flips alone would produce about "+D.expected+".";
+const cs=["All conferences",...[...new Set(D.teams.map(t=>t.conf))].sort()];cs.forEach(c=>{const o=el("option","",c);o.value=c;$("c").appendChild(o);});
+let mode="hi",all=false,open=null;const cov=t=>t.cw+t.cl?t.cw/(t.cw+t.cl):-1;
+const S={hi:(a,b)=>b.bp-a.bp||b.avg-a.avg,lo:(a,b)=>a.bp-b.bp||a.avg-b.avg,avg:(a,b)=>b.avg-a.avg,cov:(a,b)=>cov(b)-cov(a)||b.avg-a.avg};
+function draw(){
+  const t=$("t");t.textContent="";const h=el("tr");["Team","Beat model","Avg gap","Spread"].forEach(x=>h.appendChild(el("th","",x)));t.appendChild(h);
+  const q=$("q").value.trim().toLowerCase(),c=$("c").value;const L=D.teams.filter(x=>(!q||x.name.toLowerCase().includes(q))&&(c===cs[0]||x.conf===c)).sort(S[mode]);
+  (all?L:L.slice(0,25)).forEach(x=>{const r=el("tr"),a=el("td"),b=el("button","tb",x.name);b.setAttribute("aria-expanded",String(open===x.id));b.addEventListener("click",()=>{open=open===x.id?null:x.id;draw();});a.appendChild(b);a.appendChild(el("span","sub",x.conf+" · "+x.w+"-"+(x.n-x.w)));r.appendChild(a);
+    const m=el("td");m.appendChild(el("span","pct",Math.round(100*x.bp)+"%"));m.appendChild(el("span","sub",x.b+" of "+x.n));r.appendChild(m);r.appendChild(el("td",x.avg>0?"m":"neg",sg(x.avg)));r.appendChild(el("td","",x.cw+"-"+x.cl));t.appendChild(r);
+    if(open===x.id){const l=el("tr","log"),d=el("td");d.colSpan=4;const w=el("div","scroll"),g=el("table"),k=el("tr");["Game","Score","Model","Spread","Gap"].forEach(z=>k.appendChild(el("th","",z)));g.appendChild(k);
+      x.g.forEach(z=>{const n=el("tr"),o=el("td","",(z[2]==="away"?"at ":z[2]==="vs"?"vs ":"")+z[1]);o.appendChild(el("span","sub",z[0]));n.appendChild(o);{const s=el("td","",(z[3]>z[4]?"W ":"L ")+z[3]+"-"+z[4]);s.style.cssText="white-space:nowrap!important";n.appendChild(s);}n.appendChild(el("td","",(z[5]>=0?"by ":"lose by ")+Math.abs(z[5]).toFixed(1)));n.appendChild(el("td","",z[6]===null?"none":(z[6]>0?"+":"")+z[6]+(z[8]>0?" ✓":z[8]<0?" ✗":"")));n.appendChild(el("td",z[7]>0?"m":"neg",sg(z[7])));g.appendChild(n);});w.appendChild(g);d.appendChild(w);l.appendChild(d);t.appendChild(l);}
+  });
+  $("count").textContent="Showing "+(all?L.length:Math.min(25,L.length))+" of "+L.length;$("more").style.display=L.length>25?"":"none";$("more").textContent=all?"Show top 25":"Show all";
+  ["hi","lo","avg","cov"].forEach(k=>$("s-"+k).setAttribute("aria-pressed",String(k===mode)));
+}
+["hi","lo","avg","cov"].forEach(k=>$("s-"+k).addEventListener("click",()=>{mode=k;draw();}));$("q").addEventListener("input",draw);$("c").addEventListener("change",draw);$("more").addEventListener("click",()=>{all=!all;draw();});draw();
+</script>
+</body>
+</html>
