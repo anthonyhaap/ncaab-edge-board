@@ -76,6 +76,9 @@ input:focus-visible,select:focus-visible,.tb:focus-visible{outline:2px solid var
 .tb{all:unset;cursor:pointer;font-weight:600;text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:3px}
 .sub{display:block;color:var(--muted);font-size:12px}
 .pct{font-weight:600}
+#t tr:has(+.yr)>td{border-bottom:0}
+.yr td{white-space:normal!important;text-align:left;font-size:13px;padding-top:0!important}
+.yr b{color:var(--muted);font-weight:600}
 .log{background:var(--bg)}
 .log td{padding:8px!important;white-space:normal!important}
 .log table td,.log table th{padding:5px 4px!important;font-size:13px}
@@ -95,7 +98,7 @@ input:focus-visible,select:focus-visible,.tb:focus-visible{outline:2px solid var
     <div class="scroll"><table id="t"></table></div>
     <div class="controls" style="margin-top:10px"><button id="more">Show all</button><span class="meta" id="count"></span></div>
   </section>
-  <div class="foot"><p><strong>Beat the model</strong> means the team finished better than the model's predicted margin. A team can lose the game and still beat the model.</p><p><strong>Average gap</strong> is how many points better or worse than predicted, per game. <strong>Spread</strong> is the team's record against the betting line. Pushes are left out.</p><p>Tap a team for its game log. Only games between two Division I teams count.</p></div>
+  <div class="foot"><p><strong>Beat the model</strong> means the team finished better than the model's predicted margin. A team can lose the game and still beat the model.</p><p><strong>Average gap</strong> is how many points better or worse than predicted, per game. <strong>Spread</strong> is the team's record against the betting line. Pushes are left out.</p><p><strong>Why</strong> splits the gap into points per game, compared with the average team. It explains what happened. In five past seasons none of these causes carried over, including three-point shooting, so it does not say what comes next. With and without numbers cover few games and do not prove a player is the reason.</p><p>Tap a team for its game log. Only games between two Division I teams count.</p></div>
 </div>
 <script>
 const D=/*__DATA__*/null;
@@ -110,7 +113,8 @@ function draw(){
   const q=$("q").value.trim().toLowerCase(),c=$("c").value;const L=D.teams.filter(x=>(!q||x.name.toLowerCase().includes(q))&&(c===cs[0]||x.conf===c)).sort(S[mode]);
   (all?L:L.slice(0,25)).forEach(x=>{const r=el("tr"),a=el("td"),b=el("button","tb",x.name);b.setAttribute("aria-expanded",String(open===x.id));b.addEventListener("click",()=>{open=open===x.id?null:x.id;draw();});a.appendChild(b);a.appendChild(el("span","sub",x.conf+" · "+x.w+"-"+(x.n-x.w)));r.appendChild(a);
     const m=el("td");m.appendChild(el("span","pct",Math.round(100*x.bp)+"%"));m.appendChild(el("span","sub",x.b+" of "+x.n));r.appendChild(m);r.appendChild(el("td",x.avg>0?"m":"neg",sg(x.avg)));r.appendChild(el("td","",x.cw+"-"+x.cl));t.appendChild(r);
-    if(open===x.id){const l=el("tr","log"),d=el("td");d.colSpan=4;const w=el("div","scroll"),g=el("table"),k=el("tr");["Game","Score","Model","Spread","Gap"].forEach(z=>k.appendChild(el("th","",z)));g.appendChild(k);
+    {const y=el("tr","yr"),d=el("td");d.colSpan=4;d.appendChild(el("b","","Why: "));d.appendChild(document.createTextNode(x.why.length?x.why.map(z=>z[0]+" "+sg(z[1])).join("; "):"no single cause stands out"));if(x.line.length)d.appendChild(el("span","sub",x.line[0]));y.appendChild(d);t.appendChild(y);}
+    if(open===x.id){const l=el("tr","log"),d=el("td");d.colSpan=4;const w=el("div","scroll"),g=el("table"),k=el("tr");if(x.line.length>1){const u=el("div","sub");u.style.paddingBottom="6px";u.textContent=x.line.slice(1).join(". ")+".";d.appendChild(u);}["Game","Score","Model","Spread","Gap"].forEach(z=>k.appendChild(el("th","",z)));g.appendChild(k);
       x.g.forEach(z=>{const n=el("tr"),o=el("td","",(z[2]==="away"?"at ":z[2]==="vs"?"vs ":"")+z[1]);o.appendChild(el("span","sub",z[0]));n.appendChild(o);{const s=el("td","",(z[3]>z[4]?"W ":"L ")+z[3]+"-"+z[4]);s.style.cssText="white-space:nowrap!important";n.appendChild(s);}n.appendChild(el("td","",(z[5]>=0?"by ":"lose by ")+Math.abs(z[5]).toFixed(1)));n.appendChild(el("td","",z[6]===null?"none":(z[6]>0?"+":"")+z[6]+(z[8]>0?" ✓":z[8]<0?" ✗":"")));n.appendChild(el("td",z[7]>0?"m":"neg",sg(z[7])));g.appendChild(n);});w.appendChild(g);d.appendChild(w);l.appendChild(d);t.appendChild(l);}
   });
   $("count").textContent="Showing "+(all?L.length:Math.min(25,L.length))+" of "+L.length;$("more").style.display=L.length>25?"":"none";$("more").textContent=all?"Show top 25":"Show all";
