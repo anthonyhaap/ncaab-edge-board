@@ -46,7 +46,7 @@
     "Robert Morris",
     74,
     "Ohio",
-    0.709,
+    0.708,
     true
    ],
    [
@@ -64,7 +64,7 @@
     "Boise State",
     61,
     "New Mexico",
-    0.507,
+    0.511,
     true
    ],
    [
@@ -73,7 +73,7 @@
     "Oregon State",
     85,
     "Oregon State",
-    0.562,
+    0.558,
     false
    ],
    [
@@ -125,12 +125,12 @@
    [
     0,
     2226,
-    1072
+    1073
    ],
    [
     1,
-    1556,
-    743
+    1555,
+    742
    ],
    [
     2,
@@ -157,7 +157,7 @@
    [
     "2026-12",
     931,
-    462
+    463
    ]
   ]
  },
@@ -262,7 +262,7 @@
    "home_id": 2641,
    "away_id": 2400,
    "neutral": false,
-   "m": 35.5,
+   "m": 35.6,
    "t": 136.9,
    "p": 0.999,
    "gp": 12,
@@ -597,7 +597,7 @@
    "neutral": false,
    "m": 19.2,
    "t": 146.5,
-   "p": 0.954,
+   "p": 0.955,
    "gp": 12,
    "why": [
     "Radford: Mathieu Grujicic 14 ppg, Tristan Gross and Frederik Erichsen missed last game",
@@ -669,7 +669,7 @@
    "neutral": false,
    "m": -2.3,
    "t": 128.7,
-   "p": 0.419,
+   "p": 0.42,
    "gp": 11,
    "why": [
     "Marist: Dywane Chess 14 ppg",
@@ -830,8 +830,8 @@
    "home_id": 239,
    "away_id": 2400,
    "neutral": false,
-   "m": 34.0,
-   "t": 145.8,
+   "m": 33.9,
+   "t": 145.7,
    "p": 0.999,
    "gp": 11,
    "why": [
@@ -1160,7 +1160,7 @@
    "away_id": 2415,
    "neutral": false,
    "m": 38.6,
-   "t": 154.8,
+   "t": 154.9,
    "p": 1.0,
    "gp": 12,
    "why": [
@@ -1179,7 +1179,7 @@
    "away_id": 79,
    "neutral": false,
    "m": 16.4,
-   "t": 150.1,
+   "t": 150.0,
    "p": 0.925,
    "gp": 12,
    "why": [
@@ -1198,7 +1198,7 @@
    "away_id": 2674,
    "neutral": false,
    "m": -7.6,
-   "t": 138.4,
+   "t": 138.3,
    "p": 0.251,
    "gp": 11,
    "why": [
@@ -1217,7 +1217,7 @@
    "neutral": false,
    "m": 18.4,
    "t": 165.3,
-   "p": 0.947,
+   "p": 0.948,
    "gp": 11,
    "why": [
     "Lamar: Quante Berry 22 ppg, Niccolo Moretti missed last game",
@@ -1235,7 +1235,7 @@
    "away_id": 279,
    "neutral": false,
    "m": 25.2,
-   "t": 151.1,
+   "t": 151.3,
    "p": 0.987,
    "gp": 13,
    "why": [
