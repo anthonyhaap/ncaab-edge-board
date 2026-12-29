@@ -1,22 +1,22 @@
 {
  "winners": {
-  "n": 2233,
-  "right": 1691,
+  "n": 2244,
+  "right": 1702,
   "conf": [
    [
     "90% or more",
-    735,
-    708
+    744,
+    717
    ],
    [
     "80 to 89%",
-    352,
-    288
+    353,
+    289
    ],
    [
     "70 to 79%",
-    328,
-    232
+    329,
+    233
    ],
    [
     "60 to 69%",
@@ -29,108 +29,126 @@
     237
    ]
   ],
-  "last_date": "2026-12-23",
+  "last_date": "2026-12-28",
   "last": [
    [
-    "NJIT",
-    69,
-    "Wagner",
-    71,
-    "Wagner",
-    0.648,
+    "Charleston Southern",
+    83,
+    "Old Dominion",
+    84,
+    "Old Dominion",
+    0.875,
     true
    ],
    [
-    "Ohio",
-    92,
-    "Robert Morris",
-    74,
-    "Ohio",
-    0.708,
-    true
-   ],
-   [
-    "Georgetown",
-    63,
-    "UConn",
-    87,
-    "UConn",
-    0.902,
-    true
-   ],
-   [
-    "New Mexico",
-    73,
-    "Boise State",
-    61,
-    "New Mexico",
-    0.511,
-    true
-   ],
-   [
-    "Santa Clara",
-    100,
-    "Oregon State",
-    85,
-    "Oregon State",
-    0.558,
-    false
-   ],
-   [
-    "Marquette",
-    80,
-    "Butler",
-    77,
-    "Marquette",
-    0.79,
-    true
-   ],
-   [
-    "SE Louisiana",
-    54,
-    "Dayton",
-    71,
-    "Dayton",
-    0.911,
-    true
-   ],
-   [
-    "St. John's",
-    75,
-    "Seton Hall",
-    68,
-    "St. John's",
-    0.81,
-    true
-   ],
-   [
-    "Idaho",
+    "Gardner-Webb",
     60,
-    "Arizona State",
-    72,
-    "Arizona State",
-    0.942,
+    "Kentucky",
+    73,
+    "Kentucky",
+    0.994,
+    true
+   ],
+   [
+    "Jackson State",
+    49,
+    "Ole Miss",
+    94,
+    "Ole Miss",
+    0.998,
+    true
+   ],
+   [
+    "Campbell",
+    67,
+    "Mississippi State",
+    89,
+    "Mississippi State",
+    0.935,
+    true
+   ],
+   [
+    "Stetson",
+    77,
+    "Central Arkansas",
+    79,
+    "Central Arkansas",
+    0.907,
+    true
+   ],
+   [
+    "Mississippi Valley State",
+    55,
+    "Texas Tech",
+    93,
+    "Texas Tech",
+    0.999,
+    true
+   ],
+   [
+    "UL Monroe",
+    60,
+    "Oklahoma",
+    69,
+    "Oklahoma",
+    0.988,
+    true
+   ],
+   [
+    "Washington State",
+    63,
+    "LSU",
+    86,
+    "LSU",
+    0.959,
+    true
+   ],
+   [
+    "West Florida",
+    70,
+    "Tarleton State",
+    77,
+    "Tarleton State",
+    0.771,
+    true
+   ],
+   [
+    "Incarnate Word",
+    61,
+    "Arizona",
+    91,
+    "Arizona",
+    0.999,
+    true
+   ],
+   [
+    "Cornell",
+    64,
+    "Washington",
+    85,
+    "Washington",
+    0.923,
     true
    ]
   ]
  },
- "data_through": "2026-12-23",
+ "data_through": "2026-12-28",
  "season": {
-  "games": 2226,
+  "games": 2237,
   "model_mae": 9.75,
-  "line_mae": 9.31,
-  "fav_pct": 0.7551662174303684,
-  "model_pct": 0.7578616352201258,
+  "line_mae": 9.3,
+  "fav_pct": 0.7563701385784533,
+  "model_pct": 0.7590523021904336,
   "rows": [
    [
     0,
-    2226,
-    1072
+    2237,
+    1076
    ],
    [
     1,
-    1557,
-    743
+    1564,
+    745
    ],
    [
     2,
@@ -156,217 +174,12 @@
    ],
    [
     "2026-12",
-    931,
-    463
+    942,
+    467
    ]
   ]
  },
  "games": [
-  {
-   "id": 401911388,
-   "date": "2026-12-28",
-   "tip": "2026-12-28T22:00:00Z",
-   "home": "Old Dominion",
-   "away": "Charleston Southern",
-   "home_id": 295,
-   "away_id": 2127,
-   "neutral": false,
-   "m": 13.0,
-   "t": 148.1,
-   "p": 0.875,
-   "gp": 12,
-   "why": [
-    "Charleston Southern: Anthony Ruffolo 21 ppg",
-    "Old Dominion: Zacch Wiggins 15 ppg, Jared Turner and Zamoku Weluche-Ume missed last game"
-   ]
-  },
-  {
-   "id": 401911400,
-   "date": "2026-12-28",
-   "tip": "2026-12-29T00:00:00Z",
-   "home": "Kentucky",
-   "away": "Gardner-Webb",
-   "home_id": 96,
-   "away_id": 2241,
-   "neutral": false,
-   "m": 28.5,
-   "t": 146.7,
-   "p": 0.994,
-   "gp": 11,
-   "why": [
-    "Gardner-Webb: Seth Brown 15 ppg",
-    "Kentucky: Malachi Moreno 16 ppg"
-   ]
-  },
-  {
-   "id": 401921041,
-   "date": "2026-12-28",
-   "tip": "2026-12-29T00:00:00Z",
-   "home": "Ole Miss",
-   "away": "Jackson State",
-   "home_id": 145,
-   "away_id": 2296,
-   "neutral": false,
-   "m": 32.4,
-   "t": 142.8,
-   "p": 0.998,
-   "gp": 13,
-   "why": [
-    "Jackson State: Mike Williams 14 ppg, DJ Davis missed last game",
-    "Ole Miss: Adam Clark 15 ppg, Santiago Trouet missed last game"
-   ]
-  },
-  {
-   "id": 401906799,
-   "date": "2026-12-28",
-   "tip": "2026-12-29T00:30:00Z",
-   "home": "Mississippi State",
-   "away": "Campbell",
-   "home_id": 344,
-   "away_id": 2097,
-   "neutral": false,
-   "m": 17.2,
-   "t": 154.8,
-   "p": 0.935,
-   "gp": 13,
-   "why": [
-    "Campbell: Lance Waddles 18 ppg",
-    "Mississippi State: Josh Hubbard 18 ppg"
-   ]
-  },
-  {
-   "id": 401917946,
-   "date": "2026-12-28",
-   "tip": "2026-12-29T00:30:00Z",
-   "home": "Central Arkansas",
-   "away": "Stetson",
-   "home_id": 2110,
-   "away_id": 56,
-   "neutral": false,
-   "m": 15.1,
-   "t": 155.5,
-   "p": 0.907,
-   "gp": 10,
-   "why": [
-    "Stetson: Magnus Entenmann 14 ppg",
-    "Central Arkansas: Ty Robinson 17 ppg, Harry Beauchamp missed last game",
-    "Stetson travels 774 miles"
-   ]
-  },
-  {
-   "id": 401921138,
-   "date": "2026-12-28",
-   "tip": "2026-12-29T00:30:00Z",
-   "home": "Texas Tech",
-   "away": "Mississippi Valley State",
-   "home_id": 2641,
-   "away_id": 2400,
-   "neutral": false,
-   "m": 35.6,
-   "t": 136.6,
-   "p": 0.999,
-   "gp": 12,
-   "why": [
-    "Mississippi Valley State: Tymias Williams 12 ppg",
-    "Texas Tech: Dra Gibbs-Lawhorn 14 ppg",
-    "Mississippi Valley State travels 664 miles",
-    "altitude 3,200 ft"
-   ]
-  },
-  {
-   "id": 401906814,
-   "date": "2026-12-28",
-   "tip": "2026-12-29T01:00:00Z",
-   "home": "Oklahoma",
-   "away": "UL Monroe",
-   "home_id": 201,
-   "away_id": 2433,
-   "neutral": false,
-   "m": 25.8,
-   "t": 145.4,
-   "p": 0.988,
-   "gp": 12,
-   "why": [
-    "UL Monroe: Dayjaun Anderson 18 ppg, Quaran McPherson missed last game",
-    "Oklahoma: Derrion Reid 12 ppg"
-   ]
-  },
-  {
-   "id": 401921814,
-   "date": "2026-12-28",
-   "tip": "2026-12-29T01:00:00Z",
-   "home": "LSU",
-   "away": "Washington State",
-   "home_id": 99,
-   "away_id": 265,
-   "neutral": false,
-   "m": 19.8,
-   "t": 151.5,
-   "p": 0.959,
-   "gp": 13,
-   "why": [
-    "Washington State: Jaylen Harrell 12 ppg, Sebastian Akins missed last game",
-    "LSU: Donovan Dent 15 ppg",
-    "Washington State travels 1,785 miles"
-   ]
-  },
-  {
-   "id": 401922258,
-   "date": "2026-12-28",
-   "tip": "2026-12-29T01:00:00Z",
-   "home": "Tarleton State",
-   "away": "West Florida",
-   "home_id": 2627,
-   "away_id": 2697,
-   "neutral": false,
-   "m": 8.4,
-   "t": 140.3,
-   "p": 0.771,
-   "gp": 10,
-   "why": [
-    "West Florida: DJ Shine 17 ppg",
-    "Tarleton State: Leroy Kelly IV 12 ppg, Trey Harris III and Brett Freeman missed last game",
-    "West Florida travels 660 miles"
-   ]
-  },
-  {
-   "id": 401909749,
-   "date": "2026-12-28",
-   "tip": "2026-12-29T02:00:00Z",
-   "home": "Arizona",
-   "away": "Incarnate Word",
-   "home_id": 12,
-   "away_id": 2916,
-   "neutral": false,
-   "m": 36.5,
-   "t": 152.1,
-   "p": 0.999,
-   "gp": 13,
-   "why": [
-    "Incarnate Word: Godswill Erheriene 13 ppg",
-    "Arizona: Motiejus Krivas 21 ppg, Ivan Kharchenkov missed last game",
-    "Incarnate Word travels 762 miles"
-   ]
-  },
-  {
-   "id": 401924726,
-   "date": "2026-12-28",
-   "tip": "2026-12-29T03:00:00Z",
-   "home": "Washington",
-   "away": "Cornell",
-   "home_id": 264,
-   "away_id": 172,
-   "neutral": false,
-   "m": 16.2,
-   "t": 160.8,
-   "p": 0.923,
-   "gp": 10,
-   "why": [
-    "Cornell: Mateen Rafiq 12 ppg, Anthony Nimani missed last game",
-    "Washington: LeJuan Watts 18 ppg",
-    "Cornell travels 2,233 miles"
-   ]
-  },
   {
    "id": 401918095,
    "date": "2026-12-29",
@@ -376,13 +189,49 @@
    "home_id": 228,
    "away_id": 258,
    "neutral": false,
-   "m": -10.6,
+   "m": -10.4,
    "t": 138.3,
-   "p": 0.175,
+   "p": 0.179,
    "gp": 13,
    "why": [
     "Virginia: Sam Lewis 16 ppg",
     "Clemson: Ace Buckner 17 ppg"
+   ]
+  },
+  {
+   "id": 401925102,
+   "date": "2026-12-29",
+   "tip": "2026-12-29T19:00:00Z",
+   "home": "Houston",
+   "away": "Texas A&M-Corpus Christi",
+   "home_id": 248,
+   "away_id": 357,
+   "neutral": false,
+   "m": 28.9,
+   "t": 139.0,
+   "p": 0.995,
+   "gp": 11,
+   "why": [
+    "Texas A&M-Corpus Christi: Daniel Michelini-Jackson 14 ppg",
+    "Houston: Mercy Miller 15 ppg"
+   ]
+  },
+  {
+   "id": 401919046,
+   "date": "2026-12-29",
+   "tip": "2026-12-29T19:00:00Z",
+   "home": "Oklahoma State",
+   "away": "Houston Christian",
+   "home_id": 197,
+   "away_id": 2277,
+   "neutral": false,
+   "m": 22.1,
+   "t": 159.5,
+   "p": 0.974,
+   "gp": 11,
+   "why": [
+    "Houston Christian: Max Alexander 18 ppg",
+    "Oklahoma State: Kashie Natt 12 ppg, Jordan Burks missed last game"
    ]
   },
   {
@@ -395,8 +244,8 @@
    "away_id": 108,
    "neutral": false,
    "m": 1.6,
-   "t": 130.8,
-   "p": 0.557,
+   "t": 130.9,
+   "p": 0.555,
    "gp": 11,
    "why": [
     "Harvard: Robert Hinton 14 ppg",
@@ -412,49 +261,13 @@
    "home_id": 159,
    "away_id": 284,
    "neutral": false,
-   "m": 9.2,
+   "m": 9.1,
    "t": 144.2,
-   "p": 0.79,
+   "p": 0.789,
    "gp": 10,
    "why": [
     "Stonehill: Eli Greenberg 12 ppg",
     "Dartmouth: Anton Strelnikov 14 ppg"
-   ]
-  },
-  {
-   "id": 401919046,
-   "date": "2026-12-29",
-   "tip": "2026-12-29T19:00:00Z",
-   "home": "Oklahoma State",
-   "away": "Houston Christian",
-   "home_id": 197,
-   "away_id": 2277,
-   "neutral": false,
-   "m": 22.3,
-   "t": 159.4,
-   "p": 0.975,
-   "gp": 11,
-   "why": [
-    "Houston Christian: Max Alexander 18 ppg",
-    "Oklahoma State: Kashie Natt 12 ppg, Jordan Burks missed last game"
-   ]
-  },
-  {
-   "id": 401925102,
-   "date": "2026-12-29",
-   "tip": "2026-12-29T19:00:00Z",
-   "home": "Houston",
-   "away": "Texas A&M-Corpus Christi",
-   "home_id": 248,
-   "away_id": 357,
-   "neutral": false,
-   "m": 29.0,
-   "t": 139.0,
-   "p": 0.995,
-   "gp": 11,
-   "why": [
-    "Texas A&M-Corpus Christi: Daniel Michelini-Jackson 14 ppg",
-    "Houston: Mercy Miller 15 ppg"
    ]
   },
   {
@@ -466,7 +279,7 @@
    "home_id": 2132,
    "away_id": 2065,
    "neutral": false,
-   "m": 19.8,
+   "m": 19.9,
    "t": 145.6,
    "p": 0.96,
    "gp": 12,
@@ -486,86 +299,13 @@
    "away_id": 112358,
    "neutral": false,
    "m": 40.0,
-   "t": 147.8,
+   "t": 147.9,
    "p": 1.0,
    "gp": 13,
    "why": [
     "Long Island University: Daquan Davis 15 ppg, Jahki Howard and Daquan Davis missed last game",
     "Florida: Thomas Haugh 15 ppg",
     "Long Island University travels 894 miles"
-   ]
-  },
-  {
-   "id": 401918093,
-   "date": "2026-12-29",
-   "tip": "2026-12-29T23:00:00Z",
-   "home": "Florida State",
-   "away": "Syracuse",
-   "home_id": 52,
-   "away_id": 183,
-   "neutral": false,
-   "m": 0.8,
-   "t": 158.3,
-   "p": 0.529,
-   "gp": 13,
-   "why": [
-    "Syracuse: Ryan Moesch 13 ppg, Sadiq White Jr. and Gavin Doty missed last game",
-    "Florida State: Sebastian Rancik 22 ppg, Anthony Robinson II and Shon Abaev missed last game",
-    "Syracuse travels 980 miles"
-   ]
-  },
-  {
-   "id": 401921824,
-   "date": "2026-12-29",
-   "tip": "2026-12-29T23:00:00Z",
-   "home": "South Carolina",
-   "away": "South Carolina State",
-   "home_id": 2579,
-   "away_id": 2569,
-   "neutral": false,
-   "m": 23.0,
-   "t": 143.6,
-   "p": 0.979,
-   "gp": 13,
-   "why": [
-    "South Carolina State: Noah Treadwell 11 ppg",
-    "South Carolina: Marcus Johnson 15 ppg"
-   ]
-  },
-  {
-   "id": 401921092,
-   "date": "2026-12-29",
-   "tip": "2026-12-29T23:00:00Z",
-   "home": "UMBC",
-   "away": "Coppin State",
-   "home_id": 2378,
-   "away_id": 2154,
-   "neutral": false,
-   "m": 5.1,
-   "t": 134.1,
-   "p": 0.674,
-   "gp": 13,
-   "why": [
-    "Coppin State: Brendan Johnson 12 ppg",
-    "UMBC: Aidan Able 9 ppg, Riley Jacobs missed last game"
-   ]
-  },
-  {
-   "id": 401926137,
-   "date": "2026-12-29",
-   "tip": "2026-12-29T23:00:00Z",
-   "home": "Rutgers",
-   "away": "Delaware State",
-   "home_id": 164,
-   "away_id": 2169,
-   "neutral": false,
-   "m": 25.4,
-   "t": 147.5,
-   "p": 0.987,
-   "gp": 11,
-   "why": [
-    "Delaware State: Joshua Obiora 13 ppg",
-    "Rutgers: Tariq Francis 16 ppg"
    ]
   },
   {
@@ -587,6 +327,79 @@
    ]
   },
   {
+   "id": 401921824,
+   "date": "2026-12-29",
+   "tip": "2026-12-29T23:00:00Z",
+   "home": "South Carolina",
+   "away": "South Carolina State",
+   "home_id": 2579,
+   "away_id": 2569,
+   "neutral": false,
+   "m": 23.0,
+   "t": 143.6,
+   "p": 0.979,
+   "gp": 13,
+   "why": [
+    "South Carolina State: Noah Treadwell 11 ppg",
+    "South Carolina: Marcus Johnson 15 ppg"
+   ]
+  },
+  {
+   "id": 401918093,
+   "date": "2026-12-29",
+   "tip": "2026-12-29T23:00:00Z",
+   "home": "Florida State",
+   "away": "Syracuse",
+   "home_id": 52,
+   "away_id": 183,
+   "neutral": false,
+   "m": 0.9,
+   "t": 158.4,
+   "p": 0.533,
+   "gp": 13,
+   "why": [
+    "Syracuse: Ryan Moesch 13 ppg, Sadiq White Jr. and Gavin Doty missed last game",
+    "Florida State: Sebastian Rancik 22 ppg, Anthony Robinson II and Shon Abaev missed last game",
+    "Syracuse travels 980 miles"
+   ]
+  },
+  {
+   "id": 401926137,
+   "date": "2026-12-29",
+   "tip": "2026-12-29T23:00:00Z",
+   "home": "Rutgers",
+   "away": "Delaware State",
+   "home_id": 164,
+   "away_id": 2169,
+   "neutral": false,
+   "m": 25.3,
+   "t": 147.5,
+   "p": 0.987,
+   "gp": 11,
+   "why": [
+    "Delaware State: Joshua Obiora 13 ppg",
+    "Rutgers: Tariq Francis 16 ppg"
+   ]
+  },
+  {
+   "id": 401921092,
+   "date": "2026-12-29",
+   "tip": "2026-12-29T23:00:00Z",
+   "home": "UMBC",
+   "away": "Coppin State",
+   "home_id": 2378,
+   "away_id": 2154,
+   "neutral": false,
+   "m": 5.1,
+   "t": 134.1,
+   "p": 0.673,
+   "gp": 13,
+   "why": [
+    "Coppin State: Brendan Johnson 12 ppg",
+    "UMBC: Aidan Able 9 ppg, Riley Jacobs missed last game"
+   ]
+  },
+  {
    "id": 401916302,
    "date": "2026-12-29",
    "tip": "2026-12-29T23:30:00Z",
@@ -595,7 +408,7 @@
    "home_id": 120,
    "away_id": 2515,
    "neutral": false,
-   "m": 19.2,
+   "m": 19.1,
    "t": 146.2,
    "p": 0.954,
    "gp": 12,
@@ -613,9 +426,9 @@
    "home_id": 399,
    "away_id": 171,
    "neutral": false,
-   "m": -8.4,
+   "m": -8.5,
    "t": 150.2,
-   "p": 0.229,
+   "p": 0.227,
    "gp": 12,
    "why": [
     "Columbia: Gerard O'Keefe 15 ppg",
@@ -631,31 +444,13 @@
    "home_id": 61,
    "away_id": 2454,
    "neutral": false,
-   "m": 23.0,
+   "m": 23.1,
    "t": 167.5,
    "p": 0.979,
    "gp": 12,
    "why": [
     "North Florida: Kent Jackson 15 ppg",
     "Georgia: Kanon Catchings 16 ppg"
-   ]
-  },
-  {
-   "id": 401906859,
-   "date": "2026-12-29",
-   "tip": "2026-12-30T00:00:00Z",
-   "home": "Tennessee",
-   "away": "Norfolk State",
-   "home_id": 2633,
-   "away_id": 2450,
-   "neutral": false,
-   "m": 28.8,
-   "t": 145.7,
-   "p": 0.994,
-   "gp": 13,
-   "why": [
-    "Norfolk State: Jordan Skyers 16 ppg",
-    "Tennessee: Terrence Hill Jr. 14 ppg"
    ]
   },
   {
@@ -677,75 +472,22 @@
    ]
   },
   {
-   "id": 401922524,
+   "id": 401909758,
    "date": "2026-12-29",
    "tip": "2026-12-30T00:00:00Z",
-   "home": "Belmont",
-   "away": "Northern Iowa",
-   "home_id": 2057,
-   "away_id": 2460,
+   "home": "Baylor",
+   "away": "Mississippi Valley State",
+   "home_id": 239,
+   "away_id": 2400,
    "neutral": false,
-   "m": 5.4,
-   "t": 143.2,
-   "p": 0.684,
-   "gp": 12,
+   "m": 36.9,
+   "t": 145.8,
+   "p": 0.999,
+   "gp": 11,
    "why": [
-    "Northern Iowa: Greyson Uelmen 17 ppg",
-    "Belmont: Jack Smiley 17 ppg"
-   ]
-  },
-  {
-   "id": 401928839,
-   "date": "2026-12-29",
-   "tip": "2026-12-30T00:00:00Z",
-   "home": "Villanova",
-   "away": "Fairleigh Dickinson",
-   "home_id": 222,
-   "away_id": 161,
-   "neutral": false,
-   "m": 24.7,
-   "t": 145.2,
-   "p": 0.985,
-   "gp": 12,
-   "why": [
-    "Fairleigh Dickinson: Bol Agu 12 ppg, Raysean Johnson missed last game",
-    "Villanova: Tyler Perkins 15 ppg"
-   ]
-  },
-  {
-   "id": 401911067,
-   "date": "2026-12-29",
-   "tip": "2026-12-30T00:00:00Z",
-   "home": "Massachusetts",
-   "away": "Akron",
-   "home_id": 113,
-   "away_id": 2006,
-   "neutral": false,
-   "m": -5.9,
-   "t": 153.8,
-   "p": 0.301,
-   "gp": 9,
-   "why": [
-    "Akron: Tahj Staveskie 18 ppg",
-    "Massachusetts: Jordan Clayton 15 ppg"
-   ]
-  },
-  {
-   "id": 401922521,
-   "date": "2026-12-29",
-   "tip": "2026-12-30T00:00:00Z",
-   "home": "Indiana State",
-   "away": "Drake",
-   "home_id": 282,
-   "away_id": 2181,
-   "neutral": false,
-   "m": -2.8,
-   "t": 142.3,
-   "p": 0.402,
-   "gp": 12,
-   "why": [
-    "Drake: Jon Carroll 17 ppg",
-    "Indiana State: Jackson Cooper 12 ppg, Karmani Gregory missed last game"
+    "Mississippi Valley State: Tymias Williams 12 ppg",
+    "Baylor: Kayden Mingo 16 ppg, Isaac Celiscar missed last game",
+    "Baylor has 7 more rest days"
    ]
   },
   {
@@ -764,42 +506,6 @@
    "why": [
     "Quinnipiac: Keith McKnight 14 ppg",
     "Rider: Rich Brisco 11 ppg"
-   ]
-  },
-  {
-   "id": 401921196,
-   "date": "2026-12-29",
-   "tip": "2026-12-30T00:00:00Z",
-   "home": "Merrimack",
-   "away": "Iona",
-   "home_id": 2771,
-   "away_id": 314,
-   "neutral": false,
-   "m": 3.2,
-   "t": 130.7,
-   "p": 0.61,
-   "gp": 13,
-   "why": [
-    "Iona: Kevon Vanderhorst 16 ppg, Kosy Akametu and Ore Odutayo missed last game",
-    "Merrimack: AJ Lesburt Jr. 15 ppg"
-   ]
-  },
-  {
-   "id": 401924767,
-   "date": "2026-12-29",
-   "tip": "2026-12-30T00:00:00Z",
-   "home": "Fairfield",
-   "away": "Siena",
-   "home_id": 2217,
-   "away_id": 2561,
-   "neutral": false,
-   "m": -6.7,
-   "t": 164.1,
-   "p": 0.277,
-   "gp": 12,
-   "why": [
-    "Siena: Tim Ibukunoluwa 22 ppg",
-    "Fairfield: Declan Wucherpfennig 18 ppg"
    ]
   },
   {
@@ -822,21 +528,111 @@
    ]
   },
   {
-   "id": 401909758,
+   "id": 401906859,
    "date": "2026-12-29",
    "tip": "2026-12-30T00:00:00Z",
-   "home": "Baylor",
-   "away": "Mississippi Valley State",
-   "home_id": 239,
-   "away_id": 2400,
+   "home": "Tennessee",
+   "away": "Norfolk State",
+   "home_id": 2633,
+   "away_id": 2450,
    "neutral": false,
-   "m": 34.0,
-   "t": 145.4,
-   "p": 0.999,
-   "gp": 11,
+   "m": 28.8,
+   "t": 145.7,
+   "p": 0.994,
+   "gp": 13,
    "why": [
-    "Mississippi Valley State: Tymias Williams 12 ppg",
-    "Baylor: Kayden Mingo 16 ppg, Isaac Celiscar missed last game"
+    "Norfolk State: Jordan Skyers 16 ppg",
+    "Tennessee: Terrence Hill Jr. 14 ppg"
+   ]
+  },
+  {
+   "id": 401922521,
+   "date": "2026-12-29",
+   "tip": "2026-12-30T00:00:00Z",
+   "home": "Indiana State",
+   "away": "Drake",
+   "home_id": 282,
+   "away_id": 2181,
+   "neutral": false,
+   "m": -2.8,
+   "t": 142.2,
+   "p": 0.401,
+   "gp": 12,
+   "why": [
+    "Drake: Jon Carroll 17 ppg",
+    "Indiana State: Jackson Cooper 12 ppg, Karmani Gregory missed last game"
+   ]
+  },
+  {
+   "id": 401922524,
+   "date": "2026-12-29",
+   "tip": "2026-12-30T00:00:00Z",
+   "home": "Belmont",
+   "away": "Northern Iowa",
+   "home_id": 2057,
+   "away_id": 2460,
+   "neutral": false,
+   "m": 5.4,
+   "t": 143.2,
+   "p": 0.684,
+   "gp": 12,
+   "why": [
+    "Northern Iowa: Greyson Uelmen 17 ppg",
+    "Belmont: Jack Smiley 17 ppg"
+   ]
+  },
+  {
+   "id": 401924767,
+   "date": "2026-12-29",
+   "tip": "2026-12-30T00:00:00Z",
+   "home": "Fairfield",
+   "away": "Siena",
+   "home_id": 2217,
+   "away_id": 2561,
+   "neutral": false,
+   "m": -6.7,
+   "t": 164.1,
+   "p": 0.277,
+   "gp": 12,
+   "why": [
+    "Siena: Tim Ibukunoluwa 22 ppg",
+    "Fairfield: Declan Wucherpfennig 18 ppg"
+   ]
+  },
+  {
+   "id": 401921196,
+   "date": "2026-12-29",
+   "tip": "2026-12-30T00:00:00Z",
+   "home": "Merrimack",
+   "away": "Iona",
+   "home_id": 2771,
+   "away_id": 314,
+   "neutral": false,
+   "m": 3.2,
+   "t": 130.7,
+   "p": 0.609,
+   "gp": 13,
+   "why": [
+    "Iona: Kevon Vanderhorst 16 ppg, Kosy Akametu and Ore Odutayo missed last game",
+    "Merrimack: AJ Lesburt Jr. 15 ppg"
+   ]
+  },
+  {
+   "id": 401928839,
+   "date": "2026-12-29",
+   "tip": "2026-12-30T00:00:00Z",
+   "home": "Villanova",
+   "away": "Fairleigh Dickinson",
+   "home_id": 222,
+   "away_id": 161,
+   "neutral": false,
+   "m": 24.7,
+   "t": 145.2,
+   "p": 0.985,
+   "gp": 12,
+   "why": [
+    "Fairleigh Dickinson: Bol Agu 12 ppg, Raysean Johnson and David Jevtic missed last game",
+    "Villanova: Tyler Perkins 15 ppg"
    ]
   },
   {
@@ -848,104 +644,13 @@
    "home_id": 2617,
    "away_id": 2466,
    "neutral": false,
-   "m": 7.4,
-   "t": 138.2,
-   "p": 0.742,
+   "m": 7.3,
+   "t": 138.1,
+   "p": 0.74,
    "gp": 11,
    "why": [
     "Northwestern State: Kai Simpson 16 ppg",
     "Stephen F. Austin: Erik Makke 17 ppg"
-   ]
-  },
-  {
-   "id": 401921830,
-   "date": "2026-12-29",
-   "tip": "2026-12-30T01:00:00Z",
-   "home": "Vanderbilt",
-   "away": "Alcorn State",
-   "home_id": 238,
-   "away_id": 2016,
-   "neutral": false,
-   "m": 47.6,
-   "t": 165.9,
-   "p": 1.0,
-   "gp": 13,
-   "why": [
-    "Alcorn State: Trey Thomas 18 ppg, Jahseem Felton missed last game",
-    "Vanderbilt: Tyler Tanner 18 ppg"
-   ]
-  },
-  {
-   "id": 401922523,
-   "date": "2026-12-29",
-   "tip": "2026-12-30T01:00:00Z",
-   "home": "Murray State",
-   "away": "UIC",
-   "home_id": 93,
-   "away_id": 82,
-   "neutral": false,
-   "m": 14.4,
-   "t": 150.1,
-   "p": 0.897,
-   "gp": 12,
-   "why": [
-    "UIC: Benny Gealer 14 ppg",
-    "Murray State: Roman Domon 24 ppg"
-   ]
-  },
-  {
-   "id": 401921190,
-   "date": "2026-12-29",
-   "tip": "2026-12-30T01:00:00Z",
-   "home": "Michigan State",
-   "away": "Pennsylvania",
-   "home_id": 127,
-   "away_id": 219,
-   "neutral": false,
-   "m": 23.2,
-   "t": 152.7,
-   "p": 0.979,
-   "gp": 12,
-   "why": [
-    "Pennsylvania: Michael Zanoni 22 ppg",
-    "Michigan State: Jeremy Fears Jr. 16 ppg"
-   ]
-  },
-  {
-   "id": 401918094,
-   "date": "2026-12-29",
-   "tip": "2026-12-30T01:00:00Z",
-   "home": "Miami",
-   "away": "NC State",
-   "home_id": 2390,
-   "away_id": 152,
-   "neutral": false,
-   "m": 7.0,
-   "t": 154.4,
-   "p": 0.731,
-   "gp": 14,
-   "why": [
-    "NC State: Paul McNeil Jr. 20 ppg",
-    "Miami: Shelton Henderson 16 ppg",
-    "NC State travels 701 miles"
-   ]
-  },
-  {
-   "id": 401919743,
-   "date": "2026-12-29",
-   "tip": "2026-12-30T01:00:00Z",
-   "home": "Northwestern",
-   "away": "Chicago State",
-   "home_id": 77,
-   "away_id": 2130,
-   "neutral": false,
-   "m": 16.4,
-   "t": 134.3,
-   "p": 0.925,
-   "gp": 13,
-   "why": [
-    "Chicago State: Mike Price 15 ppg, Malik Olafioye and Mike Price missed last game",
-    "Northwestern: LA Pratt 16 ppg, Jake West missed last game"
    ]
   },
   {
@@ -957,9 +662,9 @@
    "home_id": 2628,
    "away_id": 198,
    "neutral": false,
-   "m": 22.6,
+   "m": 22.8,
    "t": 151.7,
-   "p": 0.977,
+   "p": 0.978,
    "gp": 10,
    "why": [
     "Oral Roberts: Luke Gray 17 ppg",
@@ -967,78 +672,39 @@
    ]
   },
   {
-   "id": 401916312,
+   "id": 401906875,
    "date": "2026-12-29",
    "tip": "2026-12-30T01:00:00Z",
-   "home": "Minnesota",
-   "away": "UTSA",
-   "home_id": 135,
-   "away_id": 2636,
+   "home": "Texas",
+   "away": "East Texas A&M",
+   "home_id": 251,
+   "away_id": 2837,
    "neutral": false,
-   "m": 23.3,
-   "t": 146.8,
-   "p": 0.98,
-   "gp": 11,
-   "why": [
-    "UTSA: KJ Tenner 14 ppg",
-    "Minnesota: Jaylen Crocker-Johnson 16 ppg, Grayson Grove missed last game",
-    "UTSA travels 1,112 miles"
-   ]
-  },
-  {
-   "id": 401925111,
-   "date": "2026-12-29",
-   "tip": "2026-12-30T01:00:00Z",
-   "home": "Arkansas",
-   "away": "UT Rio Grande Valley",
-   "home_id": 8,
-   "away_id": 292,
-   "neutral": false,
-   "m": 20.6,
-   "t": 146.2,
-   "p": 0.965,
-   "gp": 11,
-   "why": [
-    "UT Rio Grande Valley: Jace Posey 16 ppg, Always Wright missed last game",
-    "Arkansas: Billy Richmond III 15 ppg, Jordan Smith Jr. missed last game",
-    "UT Rio Grande Valley travels 715 miles"
-   ]
-  },
-  {
-   "id": 401909806,
-   "date": "2026-12-29",
-   "tip": "2026-12-30T01:00:00Z",
-   "home": "Kansas State",
-   "away": "Omaha",
-   "home_id": 2306,
-   "away_id": 2437,
-   "neutral": false,
-   "m": 17.3,
-   "t": 149.3,
-   "p": 0.936,
+   "m": 34.3,
+   "t": 156.6,
+   "p": 0.999,
    "gp": 12,
    "why": [
-    "Omaha: Deke Thompson 12 ppg, Grant Stubblefield missed last game",
-    "Kansas State: Brandon Rechsteiner 16 ppg"
+    "East Texas A&M: Mohamed Diakite 17 ppg, Gasper Skorjanc and Thomas Duchamp missed last game",
+    "Texas: Matas Vokietaitis 19 ppg"
    ]
   },
   {
-   "id": 401909795,
+   "id": 401909770,
    "date": "2026-12-29",
    "tip": "2026-12-30T01:00:00Z",
-   "home": "Kansas",
-   "away": "LSU New Orleans",
-   "home_id": 2305,
-   "away_id": 2443,
+   "home": "Colorado",
+   "away": "Denver",
+   "home_id": 38,
+   "away_id": 2172,
    "neutral": false,
-   "m": 36.0,
-   "t": 158.6,
-   "p": 0.999,
-   "gp": 11,
+   "m": 17.6,
+   "t": 150.7,
+   "p": 0.939,
+   "gp": 13,
    "why": [
-    "LSU New Orleans: Kahlil Singleton 17 ppg",
-    "Kansas: Tre White 18 ppg, Tyran Stokes missed last game",
-    "LSU New Orleans travels 689 miles"
+    "Denver: Carson Johnson 19 ppg",
+    "Colorado: Barrington Hargress 16 ppg"
    ]
   },
   {
@@ -1061,57 +727,40 @@
    ]
   },
   {
-   "id": 401909770,
+   "id": 401909795,
    "date": "2026-12-29",
    "tip": "2026-12-30T01:00:00Z",
-   "home": "Colorado",
-   "away": "Denver",
-   "home_id": 38,
-   "away_id": 2172,
+   "home": "Kansas",
+   "away": "LSU New Orleans",
+   "home_id": 2305,
+   "away_id": 2443,
    "neutral": false,
-   "m": 17.6,
-   "t": 150.7,
-   "p": 0.94,
-   "gp": 13,
+   "m": 35.8,
+   "t": 158.5,
+   "p": 0.999,
+   "gp": 11,
    "why": [
-    "Denver: Carson Johnson 19 ppg",
-    "Colorado: Barrington Hargress 16 ppg"
+    "LSU New Orleans: Kahlil Singleton 17 ppg",
+    "Kansas: Tre White 18 ppg, Tyran Stokes missed last game",
+    "LSU New Orleans travels 689 miles"
    ]
   },
   {
-   "id": 401906875,
+   "id": 401922523,
    "date": "2026-12-29",
    "tip": "2026-12-30T01:00:00Z",
-   "home": "Texas",
-   "away": "East Texas A&M",
-   "home_id": 251,
-   "away_id": 2837,
+   "home": "Murray State",
+   "away": "UIC",
+   "home_id": 93,
+   "away_id": 82,
    "neutral": false,
-   "m": 34.2,
-   "t": 156.5,
-   "p": 0.999,
+   "m": 14.4,
+   "t": 150.1,
+   "p": 0.897,
    "gp": 12,
    "why": [
-    "East Texas A&M: Mohamed Diakite 17 ppg, Gasper Skorjanc and Thomas Duchamp missed last game",
-    "Texas: Matas Vokietaitis 19 ppg"
-   ]
-  },
-  {
-   "id": 401920815,
-   "date": "2026-12-29",
-   "tip": "2026-12-30T01:00:00Z",
-   "home": "Texas A&M",
-   "away": "Prairie View A&M",
-   "home_id": 245,
-   "away_id": 2504,
-   "neutral": false,
-   "m": 30.5,
-   "t": 160.3,
-   "p": 0.996,
-   "gp": 9,
-   "why": [
-    "Prairie View A&M: Michael Eley 15 ppg",
-    "Texas A&M: PJ Haggerty 20 ppg, PJ Haggerty missed last game"
+    "UIC: Benny Gealer 14 ppg",
+    "Murray State: Roman Domon 24 ppg"
    ]
   },
   {
@@ -1133,6 +782,172 @@
    ]
   },
   {
+   "id": 401909806,
+   "date": "2026-12-29",
+   "tip": "2026-12-30T01:00:00Z",
+   "home": "Kansas State",
+   "away": "Omaha",
+   "home_id": 2306,
+   "away_id": 2437,
+   "neutral": false,
+   "m": 17.3,
+   "t": 149.3,
+   "p": 0.936,
+   "gp": 12,
+   "why": [
+    "Omaha: Deke Thompson 12 ppg, Grant Stubblefield missed last game",
+    "Kansas State: Brandon Rechsteiner 16 ppg"
+   ]
+  },
+  {
+   "id": 401921830,
+   "date": "2026-12-29",
+   "tip": "2026-12-30T01:00:00Z",
+   "home": "Vanderbilt",
+   "away": "Alcorn State",
+   "home_id": 238,
+   "away_id": 2016,
+   "neutral": false,
+   "m": 47.5,
+   "t": 165.9,
+   "p": 1.0,
+   "gp": 13,
+   "why": [
+    "Alcorn State: Trey Thomas 18 ppg, Jahseem Felton missed last game",
+    "Vanderbilt: Tyler Tanner 18 ppg"
+   ]
+  },
+  {
+   "id": 401916312,
+   "date": "2026-12-29",
+   "tip": "2026-12-30T01:00:00Z",
+   "home": "Minnesota",
+   "away": "UTSA",
+   "home_id": 135,
+   "away_id": 2636,
+   "neutral": false,
+   "m": 23.3,
+   "t": 146.8,
+   "p": 0.98,
+   "gp": 11,
+   "why": [
+    "UTSA: KJ Tenner 14 ppg",
+    "Minnesota: Jaylen Crocker-Johnson 16 ppg, Grayson Grove missed last game",
+    "UTSA travels 1,112 miles"
+   ]
+  },
+  {
+   "id": 401919743,
+   "date": "2026-12-29",
+   "tip": "2026-12-30T01:00:00Z",
+   "home": "Northwestern",
+   "away": "Chicago State",
+   "home_id": 77,
+   "away_id": 2130,
+   "neutral": false,
+   "m": 16.3,
+   "t": 134.3,
+   "p": 0.925,
+   "gp": 13,
+   "why": [
+    "Chicago State: Mike Price 15 ppg, Malik Olafioye and Mike Price missed last game",
+    "Northwestern: LA Pratt 16 ppg, Jake West missed last game"
+   ]
+  },
+  {
+   "id": 401921190,
+   "date": "2026-12-29",
+   "tip": "2026-12-30T01:00:00Z",
+   "home": "Michigan State",
+   "away": "Pennsylvania",
+   "home_id": 127,
+   "away_id": 219,
+   "neutral": false,
+   "m": 23.2,
+   "t": 152.7,
+   "p": 0.98,
+   "gp": 12,
+   "why": [
+    "Pennsylvania: Michael Zanoni 22 ppg",
+    "Michigan State: Jeremy Fears Jr. 16 ppg"
+   ]
+  },
+  {
+   "id": 401925111,
+   "date": "2026-12-29",
+   "tip": "2026-12-30T01:00:00Z",
+   "home": "Arkansas",
+   "away": "UT Rio Grande Valley",
+   "home_id": 8,
+   "away_id": 292,
+   "neutral": false,
+   "m": 20.5,
+   "t": 146.2,
+   "p": 0.964,
+   "gp": 11,
+   "why": [
+    "UT Rio Grande Valley: Jace Posey 16 ppg, Always Wright missed last game",
+    "Arkansas: Billy Richmond III 15 ppg, Jordan Smith Jr. missed last game",
+    "UT Rio Grande Valley travels 715 miles"
+   ]
+  },
+  {
+   "id": 401918094,
+   "date": "2026-12-29",
+   "tip": "2026-12-30T01:00:00Z",
+   "home": "Miami",
+   "away": "NC State",
+   "home_id": 2390,
+   "away_id": 152,
+   "neutral": false,
+   "m": 6.9,
+   "t": 154.3,
+   "p": 0.729,
+   "gp": 14,
+   "why": [
+    "NC State: Paul McNeil Jr. 20 ppg",
+    "Miami: Shelton Henderson 16 ppg",
+    "NC State travels 701 miles"
+   ]
+  },
+  {
+   "id": 401920815,
+   "date": "2026-12-29",
+   "tip": "2026-12-30T01:00:00Z",
+   "home": "Texas A&M",
+   "away": "Prairie View A&M",
+   "home_id": 245,
+   "away_id": 2504,
+   "neutral": false,
+   "m": 30.5,
+   "t": 160.3,
+   "p": 0.996,
+   "gp": 9,
+   "why": [
+    "Prairie View A&M: Michael Eley 15 ppg",
+    "Texas A&M: PJ Haggerty 20 ppg, PJ Haggerty missed last game"
+   ]
+  },
+  {
+   "id": 401920805,
+   "date": "2026-12-29",
+   "tip": "2026-12-30T01:30:00Z",
+   "home": "Auburn",
+   "away": "Morgan State",
+   "home_id": 2,
+   "away_id": 2415,
+   "neutral": false,
+   "m": 38.7,
+   "t": 154.6,
+   "p": 1.0,
+   "gp": 12,
+   "why": [
+    "Morgan State: Alfred Worrell Jr. 19 ppg, Ibrahima Traore and John Awoke missed last game",
+    "Auburn: Tahaad Pettiford 14 ppg, Kevin Overton missed last game",
+    "Morgan State travels 677 miles"
+   ]
+  },
+  {
    "id": 401920731,
    "date": "2026-12-29",
    "tip": "2026-12-30T01:30:00Z",
@@ -1151,62 +966,6 @@
    ]
   },
   {
-   "id": 401920805,
-   "date": "2026-12-29",
-   "tip": "2026-12-30T01:30:00Z",
-   "home": "Auburn",
-   "away": "Morgan State",
-   "home_id": 2,
-   "away_id": 2415,
-   "neutral": false,
-   "m": 38.6,
-   "t": 154.6,
-   "p": 1.0,
-   "gp": 12,
-   "why": [
-    "Morgan State: Alfred Worrell Jr. 19 ppg, Ibrahima Traore and John Awoke missed last game",
-    "Auburn: Tahaad Pettiford 14 ppg, Kevin Overton missed last game",
-    "Morgan State travels 677 miles"
-   ]
-  },
-  {
-   "id": 401920958,
-   "date": "2026-12-29",
-   "tip": "2026-12-30T02:00:00Z",
-   "home": "Arizona State",
-   "away": "Southern Illinois",
-   "home_id": 9,
-   "away_id": 79,
-   "neutral": false,
-   "m": 16.4,
-   "t": 149.8,
-   "p": 0.925,
-   "gp": 12,
-   "why": [
-    "Southern Illinois: Jalen Haynes 23 ppg",
-    "Arizona State: Paulius Murauskas 25 ppg",
-    "Southern Illinois travels 1,306 miles"
-   ]
-  },
-  {
-   "id": 401922525,
-   "date": "2026-12-29",
-   "tip": "2026-12-30T02:00:00Z",
-   "home": "Bradley",
-   "away": "Valparaiso",
-   "home_id": 71,
-   "away_id": 2674,
-   "neutral": false,
-   "m": -7.6,
-   "t": 138.1,
-   "p": 0.251,
-   "gp": 11,
-   "why": [
-    "Valparaiso: JT Pettigrew 18 ppg",
-    "Bradley: Trevon Payton 13 ppg, Josh Ibukunoluwa and Kyle Grill missed last game"
-   ]
-  },
-  {
    "id": 401925019,
    "date": "2026-12-29",
    "tip": "2026-12-30T02:00:00Z",
@@ -1215,9 +974,9 @@
    "home_id": 68,
    "away_id": 2320,
    "neutral": false,
-   "m": 18.4,
-   "t": 164.8,
-   "p": 0.948,
+   "m": 18.3,
+   "t": 164.9,
+   "p": 0.947,
    "gp": 11,
    "why": [
     "Lamar: Quante Berry 22 ppg, Niccolo Moretti missed last game",
@@ -1245,6 +1004,43 @@
    ]
   },
   {
+   "id": 401920958,
+   "date": "2026-12-29",
+   "tip": "2026-12-30T02:00:00Z",
+   "home": "Arizona State",
+   "away": "Southern Illinois",
+   "home_id": 9,
+   "away_id": 79,
+   "neutral": false,
+   "m": 16.4,
+   "t": 149.9,
+   "p": 0.926,
+   "gp": 12,
+   "why": [
+    "Southern Illinois: Jalen Haynes 23 ppg",
+    "Arizona State: Paulius Murauskas 25 ppg",
+    "Southern Illinois travels 1,306 miles"
+   ]
+  },
+  {
+   "id": 401922525,
+   "date": "2026-12-29",
+   "tip": "2026-12-30T02:00:00Z",
+   "home": "Bradley",
+   "away": "Valparaiso",
+   "home_id": 71,
+   "away_id": 2674,
+   "neutral": false,
+   "m": -7.6,
+   "t": 138.1,
+   "p": 0.251,
+   "gp": 11,
+   "why": [
+    "Valparaiso: JT Pettigrew 18 ppg",
+    "Bradley: Trevon Payton 13 ppg, Josh Ibukunoluwa and Kyle Grill missed last game"
+   ]
+  },
+  {
    "id": 401929183,
    "date": "2026-12-29",
    "tip": "2026-12-30T02:00:00Z",
@@ -1254,12 +1050,30 @@
    "away_id": 278,
    "neutral": false,
    "m": 10.7,
-   "t": 150.2,
-   "p": 0.828,
+   "t": 150.3,
+   "p": 0.827,
    "gp": 10,
    "why": [
     "Fresno State: Ross Candelino 17 ppg, Bradey Henige missed last game",
     "UC Irvine: Tama Isaac 13 ppg"
+   ]
+  },
+  {
+   "id": 401926140,
+   "date": "2026-12-29",
+   "tip": "2026-12-30T03:00:00Z",
+   "home": "UCLA",
+   "away": "San Diego State",
+   "home_id": 26,
+   "away_id": 21,
+   "neutral": false,
+   "m": 7.8,
+   "t": 147.2,
+   "p": 0.754,
+   "gp": 12,
+   "why": [
+    "San Diego State: Latrell Davis 17 ppg",
+    "UCLA: Trent Perry 16 ppg, Trent Perry missed last game"
    ]
   },
   {
@@ -1281,6 +1095,25 @@
    ]
   },
   {
+   "id": 401921070,
+   "date": "2026-12-29",
+   "tip": "2026-12-30T03:00:00Z",
+   "home": "San Francisco",
+   "away": "Yale",
+   "home_id": 2539,
+   "away_id": 43,
+   "neutral": false,
+   "m": 6.3,
+   "t": 133.0,
+   "p": 0.71,
+   "gp": 11,
+   "why": [
+    "Yale: Riley Fox 15 ppg",
+    "San Francisco: Dylan Bordon 15 ppg, Ndewedo Newbury and Ben Oosterbaan missed last game",
+    "Yale travels 2,613 miles"
+   ]
+  },
+  {
    "id": 401917594,
    "date": "2026-12-29",
    "tip": "2026-12-30T03:00:00Z",
@@ -1289,9 +1122,9 @@
    "home_id": 2351,
    "away_id": 2492,
    "neutral": false,
-   "m": -2.1,
+   "m": -2.0,
    "t": 144.7,
-   "p": 0.428,
+   "p": 0.429,
    "gp": 12,
    "why": [
     "Pepperdine: Petar Majstorovic 16 ppg",
@@ -1348,7 +1181,7 @@
    "neutral": false,
    "m": 9.9,
    "t": 162.3,
-   "p": 0.808,
+   "p": 0.809,
    "gp": 12,
    "why": [
     "Air Force: Kam Sanders 23 ppg",
@@ -1356,40 +1189,790 @@
    ]
   },
   {
-   "id": 401926140,
-   "date": "2026-12-29",
-   "tip": "2026-12-30T03:00:00Z",
-   "home": "UCLA",
-   "away": "San Diego State",
-   "home_id": 26,
-   "away_id": 21,
+   "id": 401925736,
+   "date": "2026-12-30",
+   "tip": "2026-12-30T17:00:00Z",
+   "home": "Michigan",
+   "away": "Toledo",
+   "home_id": 130,
+   "away_id": 2649,
    "neutral": false,
-   "m": 7.8,
-   "t": 147.2,
-   "p": 0.754,
+   "m": 20.8,
+   "t": 165.0,
+   "p": 0.966,
    "gp": 12,
    "why": [
-    "San Diego State: Latrell Davis 17 ppg",
-    "UCLA: Trent Perry 16 ppg, Trent Perry missed last game"
+    "Toledo: Mynor Strong 16 ppg",
+    "Michigan: Trey McKenney 17 ppg, J.P. Estrella and Moustapha Thiam missed last game"
    ]
   },
   {
-   "id": 401921070,
-   "date": "2026-12-29",
-   "tip": "2026-12-30T03:00:00Z",
-   "home": "San Francisco",
-   "away": "Yale",
-   "home_id": 2539,
-   "away_id": 43,
+   "id": 401911837,
+   "date": "2026-12-30",
+   "tip": "2026-12-30T18:00:00Z",
+   "home": "Western Carolina",
+   "away": "Chattanooga",
+   "home_id": 2717,
+   "away_id": 236,
    "neutral": false,
-   "m": 6.3,
-   "t": 133.0,
-   "p": 0.709,
+   "m": 3.4,
+   "t": 150.5,
+   "p": 0.619,
+   "gp": 10,
+   "why": [
+    "Chattanooga: Kobe McDowell-White 15 ppg",
+    "Western Carolina: Jaeden Roberts 14 ppg, Travelle Bryson missed last game"
+   ]
+  },
+  {
+   "id": 401918097,
+   "date": "2026-12-30",
+   "tip": "2026-12-30T19:00:00Z",
+   "home": "Notre Dame",
+   "away": "Stanford",
+   "home_id": 87,
+   "away_id": 24,
+   "neutral": false,
+   "m": 4.7,
+   "t": 142.7,
+   "p": 0.659,
+   "gp": 14,
+   "why": [
+    "Stanford: Julius Price 16 ppg, Austin Maurer missed last game",
+    "Notre Dame: Braeden Shrewsberry 17 ppg",
+    "Stanford travels 1,922 miles"
+   ]
+  },
+  {
+   "id": 401921271,
+   "date": "2026-12-30",
+   "tip": "2026-12-30T19:00:00Z",
+   "home": "Loyola Maryland",
+   "away": "Boston University",
+   "home_id": 2352,
+   "away_id": 104,
+   "neutral": false,
+   "m": -11.9,
+   "t": 142.7,
+   "p": 0.147,
    "gp": 11,
    "why": [
-    "Yale: Riley Fox 15 ppg",
-    "San Francisco: Dylan Bordon 15 ppg, Ndewedo Newbury and Ben Oosterbaan missed last game",
-    "Yale travels 2,613 miles"
+    "Boston University: Kyrone Alexander 18 ppg",
+    "Loyola Maryland: Leo Ricketts 13 ppg, D'Andre Harrison and Gage Howard missed last game"
+   ]
+  },
+  {
+   "id": 401921291,
+   "date": "2026-12-30",
+   "tip": "2026-12-30T19:00:00Z",
+   "home": "Holy Cross",
+   "away": "Army",
+   "home_id": 107,
+   "away_id": 349,
+   "neutral": false,
+   "m": -3.6,
+   "t": 145.9,
+   "p": 0.376,
+   "gp": 12,
+   "why": [
+    "Army: Dillon Watt 12 ppg",
+    "Holy Cross: Arius Alijosius 11 ppg"
+   ]
+  },
+  {
+   "id": 401927750,
+   "date": "2026-12-30",
+   "tip": "2026-12-30T19:00:00Z",
+   "home": "Rice",
+   "away": "Temple",
+   "home_id": 242,
+   "away_id": 218,
+   "neutral": false,
+   "m": 2.1,
+   "t": 151.0,
+   "p": 0.574,
+   "gp": 12,
+   "why": [
+    "Temple: Cam Scott 15 ppg",
+    "Rice: Jaxson Thompson 17 ppg, Jacob Dar missed last game",
+    "Temple travels 1,340 miles"
+   ]
+  },
+  {
+   "id": 401926066,
+   "date": "2026-12-30",
+   "tip": "2026-12-30T19:00:00Z",
+   "home": "Nebraska",
+   "away": "New Haven",
+   "home_id": 158,
+   "away_id": 2441,
+   "neutral": false,
+   "m": 37.7,
+   "t": 141.6,
+   "p": 1.0,
+   "gp": 11,
+   "why": [
+    "New Haven: Teshaun Steele 11 ppg",
+    "Nebraska: Braden Frager 20 ppg",
+    "New Haven travels 1,233 miles"
+   ]
+  },
+  {
+   "id": 401918096,
+   "date": "2026-12-30",
+   "tip": "2026-12-30T21:00:00Z",
+   "home": "North Carolina",
+   "away": "California",
+   "home_id": 153,
+   "away_id": 25,
+   "neutral": false,
+   "m": 4.1,
+   "t": 157.1,
+   "p": 0.641,
+   "gp": 13,
+   "why": [
+    "California: Nojus Indrusaitis 17 ppg",
+    "North Carolina: Terrence Brown 19 ppg",
+    "California travels 2,371 miles"
+   ]
+  },
+  {
+   "id": 401921248,
+   "date": "2026-12-30",
+   "tip": "2026-12-30T21:00:00Z",
+   "home": "Navy",
+   "away": "Lafayette",
+   "home_id": 2426,
+   "away_id": 322,
+   "neutral": false,
+   "m": -0.5,
+   "t": 137.1,
+   "p": 0.483,
+   "gp": 12,
+   "why": [
+    "Lafayette: Cooper Kesler 16 ppg",
+    "Navy: Jordan Pennick 15 ppg"
+   ]
+  },
+  {
+   "id": 401920580,
+   "date": "2026-12-30",
+   "tip": "2026-12-30T21:00:00Z",
+   "home": "DePaul",
+   "away": "Seton Hall",
+   "home_id": 305,
+   "away_id": 2550,
+   "neutral": false,
+   "m": 5.0,
+   "t": 129.2,
+   "p": 0.669,
+   "gp": 13,
+   "why": [
+    "Seton Hall: Elijah Fisher 10 ppg, Simeon Wilcher missed last game",
+    "DePaul: Magoon Gwath 11 ppg",
+    "Seton Hall travels 703 miles"
+   ]
+  },
+  {
+   "id": 401921891,
+   "date": "2026-12-30",
+   "tip": "2026-12-30T21:00:00Z",
+   "home": "Ohio State",
+   "away": "Oregon",
+   "home_id": 194,
+   "away_id": 2483,
+   "neutral": false,
+   "m": 8.0,
+   "t": 156.4,
+   "p": 0.76,
+   "gp": 12,
+   "why": [
+    "Oregon: Fred Payne 14 ppg, Andrew Meadow and Jasper Johnson missed last game",
+    "Ohio State: John Mobley Jr. 20 ppg",
+    "Oregon travels 2,057 miles"
+   ]
+  },
+  {
+   "id": 401924926,
+   "date": "2026-12-30",
+   "tip": "2026-12-30T21:30:00Z",
+   "home": "Lehigh",
+   "away": "American University",
+   "home_id": 2329,
+   "away_id": 44,
+   "neutral": false,
+   "m": -2.1,
+   "t": 144.0,
+   "p": 0.427,
+   "gp": 11,
+   "why": [
+    "American University: Madden Collins 19 ppg, Greg Jones missed last game",
+    "Lehigh: Hank Alvey 13 ppg"
+   ]
+  },
+  {
+   "id": 401921892,
+   "date": "2026-12-30",
+   "tip": "2026-12-30T23:00:00Z",
+   "home": "Purdue",
+   "away": "USC",
+   "home_id": 2509,
+   "away_id": 30,
+   "neutral": false,
+   "m": 3.9,
+   "t": 144.3,
+   "p": 0.634,
+   "gp": 14,
+   "why": [
+    "USC: Alijah Arenas 20 ppg, Rodney Rice and Alijah Arenas missed last game",
+    "Purdue: Daniel Jacobsen 14 ppg, Luke Ertel missed last game",
+    "USC travels 1,769 miles"
+   ]
+  },
+  {
+   "id": 401920581,
+   "date": "2026-12-30",
+   "tip": "2026-12-30T23:00:00Z",
+   "home": "Providence",
+   "away": "St. John's",
+   "home_id": 2507,
+   "away_id": 2599,
+   "neutral": false,
+   "m": -5.2,
+   "t": 153.6,
+   "p": 0.325,
+   "gp": 14,
+   "why": [
+    "St. John's: Keyshawn Hall 21 ppg, Ian Jackson missed last game",
+    "Providence: Malik Mack 13 ppg"
+   ]
+  },
+  {
+   "id": 401919216,
+   "date": "2026-12-30",
+   "tip": "2026-12-30T23:00:00Z",
+   "home": "Youngstown State",
+   "away": "Northern Illinois",
+   "home_id": 2754,
+   "away_id": 2459,
+   "neutral": false,
+   "m": -1.3,
+   "t": 145.8,
+   "p": 0.455,
+   "gp": 11,
+   "why": [
+    "Northern Illinois: David Douglas Jr. 16 ppg, Trevor Polite missed last game",
+    "Youngstown State: Jaiden Haynes 12 ppg"
+   ]
+  },
+  {
+   "id": 401911838,
+   "date": "2026-12-30",
+   "tip": "2026-12-30T23:00:00Z",
+   "home": "Wofford",
+   "away": "Tennessee Tech",
+   "home_id": 2747,
+   "away_id": 2635,
+   "neutral": false,
+   "m": -10.1,
+   "t": 170.3,
+   "p": 0.186,
+   "gp": 12,
+   "why": [
+    "Tennessee Tech: Caleb Sanders 19 ppg, Caleb Sanders missed last game",
+    "Wofford: Chace Watley 18 ppg, Cutter Sisk missed last game"
+   ]
+  },
+  {
+   "id": 401911067,
+   "date": "2026-12-30",
+   "tip": "2026-12-30T23:00:00Z",
+   "home": "Massachusetts",
+   "away": "Akron",
+   "home_id": 113,
+   "away_id": 2006,
+   "neutral": false,
+   "m": -5.9,
+   "t": 153.8,
+   "p": 0.3,
+   "gp": 9,
+   "why": [
+    "Akron: Tahj Staveskie 18 ppg",
+    "Massachusetts: Jordan Clayton 15 ppg"
+   ]
+  },
+  {
+   "id": 401911835,
+   "date": "2026-12-30",
+   "tip": "2026-12-30T23:00:00Z",
+   "home": "Mercer",
+   "away": "East Tennessee State",
+   "home_id": 2382,
+   "away_id": 2193,
+   "neutral": false,
+   "m": 1.5,
+   "t": 153.3,
+   "p": 0.554,
+   "gp": 13,
+   "why": [
+    "East Tennessee State: Tyran Mason 15 ppg",
+    "Mercer: KJ Lamonte 16 ppg"
+   ]
+  },
+  {
+   "id": 401911836,
+   "date": "2026-12-30",
+   "tip": "2026-12-30T23:00:00Z",
+   "home": "VMI",
+   "away": "Furman",
+   "home_id": 2678,
+   "away_id": 231,
+   "neutral": false,
+   "m": -7.9,
+   "t": 154.9,
+   "p": 0.244,
+   "gp": 10,
+   "why": [
+    "Furman: Marcus Kell 14 ppg",
+    "VMI: Rickey Bradley Jr. 16 ppg"
+   ]
+  },
+  {
+   "id": 401927337,
+   "date": "2026-12-30",
+   "tip": "2026-12-31T00:00:00Z",
+   "home": "Saint Joseph's",
+   "away": "Rhode Island",
+   "home_id": 2603,
+   "away_id": 227,
+   "neutral": false,
+   "m": 6.4,
+   "t": 143.2,
+   "p": 0.713,
+   "gp": 12,
+   "why": [
+    "Rhode Island: Jonah Hinton 16 ppg, Jonah Hinton missed last game",
+    "Saint Joseph's: BJ Ranson 16 ppg, Jaiden Glover-Toscano missed last game"
+   ]
+  },
+  {
+   "id": 401911834,
+   "date": "2026-12-30",
+   "tip": "2026-12-31T00:00:00Z",
+   "home": "UNC Greensboro",
+   "away": "The Citadel",
+   "home_id": 2430,
+   "away_id": 2643,
+   "neutral": false,
+   "m": 7.2,
+   "t": 143.7,
+   "p": 0.736,
+   "gp": 11,
+   "why": [
+    "The Citadel: Aaron Ekwere 14 ppg",
+    "UNC Greensboro: Cameron Grant 15 ppg, Zavier Fitch missed last game"
+   ]
+  },
+  {
+   "id": 401927334,
+   "date": "2026-12-30",
+   "tip": "2026-12-31T00:00:00Z",
+   "home": "Duquesne",
+   "away": "Davidson",
+   "home_id": 2184,
+   "away_id": 2166,
+   "neutral": false,
+   "m": -3.6,
+   "t": 138.3,
+   "p": 0.377,
+   "gp": 12,
+   "why": [
+    "Davidson: Nick Janowski 16 ppg",
+    "Duquesne: Yoav Berman 13 ppg, Kerem Konan missed last game"
+   ]
+  },
+  {
+   "id": 401919217,
+   "date": "2026-12-30",
+   "tip": "2026-12-31T00:00:00Z",
+   "home": "Northern Kentucky",
+   "away": "IU Indianapolis",
+   "home_id": 94,
+   "away_id": 85,
+   "neutral": false,
+   "m": 1.6,
+   "t": 158.2,
+   "p": 0.554,
+   "gp": 12,
+   "why": [
+    "IU Indianapolis: Kameron Tinsley 13 ppg, Billy Smith and Peyton Heiss missed last game",
+    "Northern Kentucky: Noah Pagotto 17 ppg"
+   ]
+  },
+  {
+   "id": 401920780,
+   "date": "2026-12-30",
+   "tip": "2026-12-31T00:00:00Z",
+   "home": "Bucknell",
+   "away": "Colgate",
+   "home_id": 2083,
+   "away_id": 2142,
+   "neutral": false,
+   "m": -2.3,
+   "t": 140.3,
+   "p": 0.42,
+   "gp": 12,
+   "why": [
+    "Colgate: Sam Wright 15 ppg, Andrew Alekseyenko missed last game",
+    "Bucknell: Aleksander Pachucki 15 ppg"
+   ]
+  },
+  {
+   "id": 401927339,
+   "date": "2026-12-30",
+   "tip": "2026-12-31T00:00:00Z",
+   "home": "Fordham",
+   "away": "Saint Louis",
+   "home_id": 2230,
+   "away_id": 139,
+   "neutral": false,
+   "m": -5.3,
+   "t": 156.1,
+   "p": 0.321,
+   "gp": 12,
+   "why": [
+    "Saint Louis: Trey Green 13 ppg",
+    "Fordham: Lateef Patrick Jr. 17 ppg",
+    "Saint Louis travels 882 miles"
+   ]
+  },
+  {
+   "id": 401919214,
+   "date": "2026-12-30",
+   "tip": "2026-12-31T00:00:00Z",
+   "home": "Oakland",
+   "away": "Green Bay",
+   "home_id": 2473,
+   "away_id": 2739,
+   "neutral": false,
+   "m": 3.1,
+   "t": 150.5,
+   "p": 0.607,
+   "gp": 12,
+   "why": [
+    "Green Bay: Marcus Hall 13 ppg, Orlando Lovejoy missed last game",
+    "Oakland: Chris Fields Jr. 18 ppg"
+   ]
+  },
+  {
+   "id": 401919215,
+   "date": "2026-12-30",
+   "tip": "2026-12-31T00:00:00Z",
+   "home": "Detroit Mercy",
+   "away": "Milwaukee",
+   "home_id": 2174,
+   "away_id": 270,
+   "neutral": false,
+   "m": -2.5,
+   "t": 153.8,
+   "p": 0.411,
+   "gp": 10,
+   "why": [
+    "Milwaukee: Amare Hereford 14 ppg, Danilo Jovanovich missed last game",
+    "Detroit Mercy: Tyler Spratt 12 ppg"
+   ]
+  },
+  {
+   "id": 401919219,
+   "date": "2026-12-30",
+   "tip": "2026-12-31T00:00:00Z",
+   "home": "Purdue Fort Wayne",
+   "away": "Robert Morris",
+   "home_id": 2870,
+   "away_id": 2523,
+   "neutral": false,
+   "m": 0.0,
+   "t": 135.2,
+   "p": 0.5,
+   "gp": 11,
+   "why": [
+    "Robert Morris: Jalik Dunkley 12 ppg",
+    "Purdue Fort Wayne: DeAndre Craig Jr. 13 ppg"
+   ]
+  },
+  {
+   "id": 401919218,
+   "date": "2026-12-30",
+   "tip": "2026-12-31T00:00:00Z",
+   "home": "Cleveland State",
+   "away": "Wright State",
+   "home_id": 325,
+   "away_id": 2750,
+   "neutral": false,
+   "m": -14.0,
+   "t": 150.9,
+   "p": 0.109,
+   "gp": 10,
+   "why": [
+    "Wright State: Andrea Holden 15 ppg",
+    "Cleveland State: Rayvon Griffith 15 ppg, Jordan Lowery and Alex Bruskotter missed last game"
+   ]
+  },
+  {
+   "id": 401927338,
+   "date": "2026-12-30",
+   "tip": "2026-12-31T00:00:00Z",
+   "home": "George Mason",
+   "away": "Richmond",
+   "home_id": 2244,
+   "away_id": 257,
+   "neutral": false,
+   "m": 5.1,
+   "t": 144.0,
+   "p": 0.674,
+   "gp": 13,
+   "why": [
+    "Richmond: Dominick Stewart 20 ppg",
+    "George Mason: Baraka Okojie 12 ppg, Emmanuel Kanga missed last game"
+   ]
+  },
+  {
+   "id": 401927336,
+   "date": "2026-12-30",
+   "tip": "2026-12-31T00:00:00Z",
+   "home": "Dayton",
+   "away": "La Salle",
+   "home_id": 2168,
+   "away_id": 2325,
+   "neutral": false,
+   "m": 9.9,
+   "t": 144.3,
+   "p": 0.808,
+   "gp": 12,
+   "why": [
+    "La Salle: Rob Dockery 14 ppg",
+    "Dayton: Tristian Ford 12 ppg, Zaide Lowery and Landen Joseph missed last game"
+   ]
+  },
+  {
+   "id": 401918098,
+   "date": "2026-12-30",
+   "tip": "2026-12-31T00:30:00Z",
+   "home": "Georgia Tech",
+   "away": "Duke",
+   "home_id": 59,
+   "away_id": 150,
+   "neutral": false,
+   "m": -20.6,
+   "t": 156.0,
+   "p": 0.035,
+   "gp": 13,
+   "why": [
+    "Duke: John Blackwell 13 ppg, Patrick Ngongba II missed last game",
+    "Georgia Tech: Tylis Jordan 14 ppg, Colby Garland missed last game"
+   ]
+  },
+  {
+   "id": 401927748,
+   "date": "2026-12-30",
+   "tip": "2026-12-31T00:30:00Z",
+   "home": "UAB",
+   "away": "Tulane",
+   "home_id": 5,
+   "away_id": 2655,
+   "neutral": false,
+   "m": 3.8,
+   "t": 151.2,
+   "p": 0.631,
+   "gp": 13,
+   "why": [
+    "Tulane: Krystian Lewis 20 ppg",
+    "UAB: Deuce Jones 14 ppg, Justyn Fernandez missed last game"
+   ]
+  },
+  {
+   "id": 401927340,
+   "date": "2026-12-30",
+   "tip": "2026-12-31T01:00:00Z",
+   "home": "St. Bonaventure",
+   "away": "VCU",
+   "home_id": 179,
+   "away_id": 2670,
+   "neutral": false,
+   "m": -8.9,
+   "t": 146.4,
+   "p": 0.217,
+   "gp": 13,
+   "why": [
+    "VCU: Blake Harper 19 ppg, Brandon Jennings missed last game",
+    "St. Bonaventure: Benjamin Bill 16 ppg"
+   ]
+  },
+  {
+   "id": 401920579,
+   "date": "2026-12-30",
+   "tip": "2026-12-31T01:00:00Z",
+   "home": "Georgetown",
+   "away": "Xavier",
+   "home_id": 46,
+   "away_id": 2752,
+   "neutral": false,
+   "m": -0.5,
+   "t": 160.7,
+   "p": 0.483,
+   "gp": 14,
+   "why": [
+    "Xavier: Tru Washington 12 ppg, Jovan Milicevic and Kalek House missed last game",
+    "Georgetown: Jaland Lowe 17 ppg"
+   ]
+  },
+  {
+   "id": 401922245,
+   "date": "2026-12-30",
+   "tip": "2026-12-31T01:00:00Z",
+   "home": "Little Rock",
+   "away": "Stetson",
+   "home_id": 2031,
+   "away_id": 56,
+   "neutral": false,
+   "m": 8.3,
+   "t": 155.2,
+   "p": 0.767,
+   "gp": 12,
+   "why": [
+    "Stetson: Magnus Entenmann 15 ppg, Sean Morgan missed last game",
+    "Little Rock: Jah'Likai King 16 ppg",
+    "Stetson travels 755 miles",
+    "Little Rock has 6 more rest days"
+   ]
+  },
+  {
+   "id": 401920899,
+   "date": "2026-12-30",
+   "tip": "2026-12-31T01:00:00Z",
+   "home": "Wisconsin",
+   "away": "Colorado State",
+   "home_id": 275,
+   "away_id": 36,
+   "neutral": false,
+   "m": 11.0,
+   "t": 147.5,
+   "p": 0.833,
+   "gp": 13,
+   "why": [
+    "Colorado State: Carey Booth 14 ppg, Justin Menard missed last game",
+    "Wisconsin: Owen Foxwell 13 ppg",
+    "Colorado State travels 824 miles"
+   ]
+  },
+  {
+   "id": 401918099,
+   "date": "2026-12-30",
+   "tip": "2026-12-31T01:00:00Z",
+   "home": "Virginia Tech",
+   "away": "Louisville",
+   "home_id": 259,
+   "away_id": 97,
+   "neutral": false,
+   "m": 1.1,
+   "t": 148.0,
+   "p": 0.537,
+   "gp": 13,
+   "why": [
+    "Louisville: Adrian Wooley 14 ppg, Seth Trimble missed last game",
+    "Virginia Tech: Ben Hammond 17 ppg"
+   ]
+  },
+  {
+   "id": 401927335,
+   "date": "2026-12-30",
+   "tip": "2026-12-31T01:00:00Z",
+   "home": "Loyola Chicago",
+   "away": "George Washington",
+   "home_id": 2350,
+   "away_id": 45,
+   "neutral": false,
+   "m": -5.7,
+   "t": 143.0,
+   "p": 0.307,
+   "gp": 12,
+   "why": [
+    "George Washington: Jean Aranguren 12 ppg",
+    "Loyola Chicago: Guillaume Grotzinger 12 ppg, Jason Schofield missed last game"
+   ]
+  },
+  {
+   "id": 401927751,
+   "date": "2026-12-30",
+   "tip": "2026-12-31T01:00:00Z",
+   "home": "Tulsa",
+   "away": "South Florida",
+   "home_id": 202,
+   "away_id": 58,
+   "neutral": false,
+   "m": 3.2,
+   "t": 157.8,
+   "p": 0.612,
+   "gp": 12,
+   "why": [
+    "South Florida: Chris Davis Jr. 18 ppg",
+    "Tulsa: Jaylen Lawal 14 ppg",
+    "South Florida travels 973 miles"
+   ]
+  },
+  {
+   "id": 401911577,
+   "date": "2026-12-30",
+   "tip": "2026-12-31T02:00:00Z",
+   "home": "UT Martin",
+   "away": "Morehead State",
+   "home_id": 2630,
+   "away_id": 2413,
+   "neutral": false,
+   "m": 9.3,
+   "t": 141.9,
+   "p": 0.794,
+   "gp": 12,
+   "why": [
+    "Morehead State: Clayton Parker 18 ppg",
+    "UT Martin: Davi Remagen 17 ppg"
+   ]
+  },
+  {
+   "id": 401911563,
+   "date": "2026-12-30",
+   "tip": "2026-12-31T02:00:00Z",
+   "home": "SIU Edwardsville",
+   "away": "Lindenwood",
+   "home_id": 2565,
+   "away_id": 2815,
+   "neutral": false,
+   "m": 4.6,
+   "t": 136.6,
+   "p": 0.656,
+   "gp": 10,
+   "why": [
+    "Lindenwood: Shamiere Green 11 ppg, Noah Taitz and Makhan Diouf missed last game",
+    "SIU Edwardsville: Jordan Pickett 12 ppg"
+   ]
+  },
+  {
+   "id": 401927749,
+   "date": "2026-12-30",
+   "tip": "2026-12-31T02:30:00Z",
+   "home": "Memphis",
+   "away": "East Carolina",
+   "home_id": 235,
+   "away_id": 151,
+   "neutral": false,
+   "m": 18.2,
+   "t": 156.8,
+   "p": 0.946,
+   "gp": 12,
+   "why": [
+    "East Carolina: Trevor Best 17 ppg",
+    "Memphis: Jayden Reid 21 ppg",
+    "East Carolina travels 715 miles"
    ]
   }
  ]
