@@ -1885,7 +1885,7 @@
   "line_total": 153.5,
   "logged_utc": "2026-12-30T11:14:00Z",
   "tip": "2026-12-30T23:00:00Z",
-  "close": 3.5,
+  "close": 2.5,
   "result": null
  },
  {
@@ -1987,7 +1987,7 @@
   "line_total": 142.5,
   "logged_utc": "2026-12-30T11:14:00Z",
   "tip": "2026-12-31T00:00:00Z",
-  "close": -6.5,
+  "close": -5.5,
   "result": null
  },
  {
@@ -2140,7 +2140,7 @@
   "line_total": 149.5,
   "logged_utc": "2026-12-30T11:14:00Z",
   "tip": "2026-12-31T00:00:00Z",
-  "close": 12.5,
+  "close": 11.5,
   "result": null
  },
  {
@@ -2174,7 +2174,7 @@
   "line_total": 142.5,
   "logged_utc": "2026-12-30T11:14:00Z",
   "tip": "2026-12-31T00:00:00Z",
-  "close": -10.5,
+  "close": -9.5,
   "result": null
  },
  {
@@ -2259,7 +2259,7 @@
   "line_total": 156.5,
   "logged_utc": "2026-12-30T11:14:00Z",
   "tip": "2026-12-31T01:00:00Z",
-  "close": -8.5,
+  "close": -7.5,
   "result": null
  },
  {
@@ -2276,7 +2276,7 @@
   "line_total": 149.5,
   "logged_utc": "2026-12-30T11:14:00Z",
   "tip": "2026-12-31T01:00:00Z",
-  "close": -10.5,
+  "close": -11.5,
   "result": null
  },
  {
@@ -2378,7 +2378,7 @@
   "line_total": 158.5,
   "logged_utc": "2026-12-30T11:14:00Z",
   "tip": "2026-12-31T02:30:00Z",
-  "close": -16.5,
+  "close": -17.5,
   "result": null
  }
 ]
