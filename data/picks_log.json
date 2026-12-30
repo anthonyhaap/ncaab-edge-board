@@ -1490,7 +1490,7 @@
   "line_total": 146.5,
   "logged_utc": "2026-12-29T21:55:00Z",
   "tip": "2026-12-30T03:00:00Z",
-  "close": -9.5,
+  "close": -8.5,
   "result": null
  },
  {
@@ -1507,7 +1507,7 @@
   "line_total": 169.5,
   "logged_utc": "2026-12-29T21:55:00Z",
   "tip": "2026-12-30T03:00:00Z",
-  "close": -25.5,
+  "close": -24.5,
   "result": null
  },
  {
@@ -1524,7 +1524,7 @@
   "line_total": 135.5,
   "logged_utc": "2026-12-29T21:55:00Z",
   "tip": "2026-12-30T03:00:00Z",
-  "close": -5.5,
+  "close": -6.5,
   "result": null
  },
  {
@@ -1558,7 +1558,7 @@
   "line_total": 153.5,
   "logged_utc": "2026-12-29T21:55:00Z",
   "tip": "2026-12-30T03:00:00Z",
-  "close": -14.5,
+  "close": -13.5,
   "result": null
  },
  {
@@ -1593,6 +1593,40 @@
   "logged_utc": "2026-12-29T21:55:00Z",
   "tip": "2026-12-30T03:00:00Z",
   "close": -11.5,
+  "result": null
+ },
+ {
+  "id": 401925736,
+  "date": "2026-12-30",
+  "home": "Michigan",
+  "away": "Toledo",
+  "model": "v3",
+  "model_margin": 20.8,
+  "line": -23.5,
+  "edge": -2.7,
+  "pick": "away",
+  "model_total": 165.0,
+  "line_total": 166.5,
+  "logged_utc": "2026-12-30T02:59:00Z",
+  "tip": "2026-12-30T17:00:00Z",
+  "close": -23.5,
+  "result": null
+ },
+ {
+  "id": 401911837,
+  "date": "2026-12-30",
+  "home": "Western Carolina",
+  "away": "Chattanooga",
+  "model": "v3",
+  "model_margin": 3.4,
+  "line": -2.5,
+  "edge": 0.9,
+  "pick": "home",
+  "model_total": 150.5,
+  "line_total": 147.5,
+  "logged_utc": "2026-12-30T02:59:00Z",
+  "tip": "2026-12-30T18:00:00Z",
+  "close": -2.5,
   "result": null
  }
 ]
