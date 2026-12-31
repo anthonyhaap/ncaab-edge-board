@@ -3033,7 +3033,7 @@
   "line_total": 144.5,
   "logged_utc": "2026-12-31T11:33:00Z",
   "tip": "2027-01-01T00:00:00Z",
-  "close": 8.5,
+  "close": 9.5,
   "result": null
  },
  {
@@ -3084,7 +3084,7 @@
   "line_total": 149.5,
   "logged_utc": "2026-12-31T11:33:00Z",
   "tip": "2027-01-01T01:30:00Z",
-  "close": 8.5,
+  "close": 9.5,
   "result": null
  },
  {
