@@ -109,3 +109,125 @@ captured_utc,game_id,away,home,home_spread,total,home_ml,away_ml,book
 2027-01-01T22:26:00Z,401917595,San Diego,Saint Mary's,-10.5,152.5,,,Draft Kings
 2027-01-01T22:26:00Z,401922770,BYU,Arizona State,1.5,152.5,104.0,-126.0,Draft Kings
 2027-01-01T22:26:00Z,401917596,Loyola Marymount,Seattle U,-12.5,143.5,,,Draft Kings
+2027-01-02T02:55:00Z,401913273,New Hampshire,UMass Lowell,-10.5,139.5,,,DraftKings
+2027-01-02T02:55:00Z,401921898,Rutgers,Purdue,-8.5,150.5,-352.0,280.0,DraftKings
+2027-01-02T02:55:00Z,401920585,Seton Hall,Xavier,-7.5,141.5,-315.0,253.0,DraftKings
+2027-01-02T02:55:00Z,401918105,Georgia Tech,Syracuse,-16.5,149.5,-1880.0,1160.0,DraftKings
+2027-01-02T02:55:00Z,401922769,Arizona,Iowa State,-3.5,150.5,-164.0,135.0,DraftKings
+2027-01-02T02:55:00Z,401922772,Kansas State,Baylor,-15.5,154.5,-1400.0,920.0,DraftKings
+2027-01-02T02:55:00Z,401922774,Texas Tech,Cincinnati,-1.5,138.5,-126.0,105.0,DraftKings
+2027-01-02T02:55:00Z,401905219,Towson,Campbell,-1.5,139.5,-113.0,-107.0,DraftKings
+2027-01-02T02:55:00Z,401921893,Ohio State,Iowa,-3.5,141.5,-167.0,138.0,DraftKings
+2027-01-02T02:55:00Z,401927217,Duquesne,VCU,-14.5,145.5,-1120.0,770.0,DraftKings
+2027-01-02T02:55:00Z,401918104,Clemson,NC State,-7.5,138.5,-339.0,271.0,DraftKings
+2027-01-02T02:55:00Z,401902308,Georgia,Ole Miss,-9.5,150.5,-417.0,328.0,DraftKings
+2027-01-02T02:55:00Z,401913274,NJIT,UMBC,-3.5,141.5,,,DraftKings
+2027-01-02T02:55:00Z,401911967,Louisiana,Georgia State,-6.5,131.5,-256.0,208.0,DraftKings
+2027-01-02T02:55:00Z,401911965,UL Monroe,Coastal Carolina,-9.5,146.5,-433.0,339.0,DraftKings
+2027-01-02T02:55:00Z,401911964,South Alabama,App State,-5.5,134.5,-247.0,201.0,DraftKings
+2027-01-02T02:55:00Z,401911843,VMI,Western Carolina,-8.5,147.5,-341.0,273.0,DraftKings
+2027-01-02T02:55:00Z,401911839,Chattanooga,The Citadel,6.5,144.5,224.0,-277.0,DraftKings
+2027-01-02T02:55:00Z,401919835,Mercyhurst,New Haven,5.5,128.5,,,DraftKings
+2027-01-02T02:55:00Z,401920781,Colgate,Lafayette,4.5,140.5,,,DraftKings
+2027-01-02T02:55:00Z,401922776,West Virginia,Kansas,-8.5,147.5,-344.0,275.0,DraftKings
+2027-01-02T02:55:00Z,401911071,Eastern Michigan,Miami (OH),-8.5,145.5,-340.0,272.0,DraftKings
+2027-01-02T02:55:00Z,401905218,Drexel,Hampton,1.5,135.5,-101.0,-119.0,DraftKings
+2027-01-02T02:55:00Z,401927638,UTSA,Temple,-11.5,151.5,-680.0,506.0,DraftKings
+2027-01-02T02:55:00Z,401921782,USC,Indiana,-6.5,154.5,-294.0,237.0,DraftKings
+2027-01-02T02:55:00Z,401922528,Evansville,Northern Iowa,-5.5,148.5,-246.0,201.0,DraftKings
+2027-01-02T02:55:00Z,401913272,Vermont,Binghamton,9.5,137.5,,,DraftKings
+2027-01-02T02:55:00Z,401911970,Louisiana Tech,Old Dominion,-2.5,131.5,-153.0,127.0,DraftKings
+2027-01-02T02:55:00Z,401922246,UT Arlington,Stetson,-1.5,158.5,-125.0,103.0,DraftKings
+2027-01-02T02:55:00Z,401911968,Troy,James Madison,-10.5,145.5,-640.0,477.0,DraftKings
+2027-01-02T02:55:00Z,401921292,Holy Cross,American University,-14.5,141.5,,,DraftKings
+2027-01-02T02:55:00Z,401921895,Washington,Michigan,-12.5,161.5,-730.0,537.0,DraftKings
+2027-01-02T02:55:00Z,401905221,Elon,William & Mary,-8.5,161.5,-413.0,325.0,DraftKings
+2027-01-02T02:55:00Z,401911070,Buffalo,Kent State,-7.5,143.5,-305.0,245.0,DraftKings
+2027-01-02T02:55:00Z,401921249,Bucknell,Navy,-1.5,130.5,-116.0,-104.0,DraftKings
+2027-01-02T02:55:00Z,401921897,Oregon,Penn State,2.5,154.5,112.0,-136.0,DraftKings
+2027-01-02T02:55:00Z,401911072,Western Michigan,Akron,-9.5,148.5,-427.0,335.0,DraftKings
+2027-01-02T02:55:00Z,401911073,Ohio,Bowling Green,-1.5,161.5,-116.0,-104.0,DraftKings
+2027-01-02T02:55:00Z,401911069,Ball State,Massachusetts,-8.5,143.5,-411.0,323.0,DraftKings
+2027-01-02T02:55:00Z,401920584,Providence,DePaul,-1.5,141.5,-119.0,-102.0,DraftKings
+2027-01-02T02:55:00Z,401925904,North Carolina Central,Norfolk State,-7.5,142.5,,,DraftKings
+2027-01-02T02:55:00Z,401919856,Wagner,Stonehill,-1.5,127.5,-124.0,103.0,DraftKings
+2027-01-02T02:55:00Z,401911842,Wofford,UNC Greensboro,-1.5,150.5,-110.0,-109.0,DraftKings
+2027-01-02T02:55:00Z,401905217,Stony Brook,Hofstra,3.5,129.5,135.0,-164.0,DraftKings
+2027-01-02T02:55:00Z,401919793,Le Moyne,Long Island University,-1.5,140.5,,,DraftKings
+2027-01-02T02:55:00Z,401919596,Central Connecticut,Chicago State,-1.5,128.5,-111.0,-109.0,DraftKings
+2027-01-02T02:55:00Z,401927637,East Carolina,UAB,-7.5,150.5,-278.0,225.0,DraftKings
+2027-01-02T02:55:00Z,401923405,Boston University,Lehigh,4.5,145.5,,,DraftKings
+2027-01-02T02:55:00Z,401905610,Middle Tennessee,Kennesaw State,-4.5,148.5,-208.0,171.0,DraftKings
+2027-01-02T02:55:00Z,401918103,Miami,Pittsburgh,5.5,151.5,206.0,-254.0,DraftKings
+2027-01-02T02:55:00Z,401922238,Eastern Kentucky,Queens University,-11.5,162.5,,,DraftKings
+2027-01-02T02:55:00Z,401918100,California,Duke,-16.5,146.5,-1900.0,1160.0,DraftKings
+2027-01-02T02:55:00Z,401927216,Dayton,Davidson,-5.5,139.5,-201.0,165.0,DraftKings
+2027-01-02T02:55:00Z,401922530,Southern Illinois,Valparaiso,-5.5,155.5,-225.0,184.0,DraftKings
+2027-01-02T02:55:00Z,401911966,Southern Miss,Georgia Southern,-3.5,159.5,-157.0,130.0,DraftKings
+2027-01-02T02:55:00Z,401911074,Toledo,Central Michigan,3.5,155.5,137.0,-166.0,DraftKings
+2027-01-02T02:55:00Z,401925668,Mississippi Valley State,Alabama State,-3.5,136.5,,,DraftKings
+2027-01-02T02:55:00Z,401918106,Virginia Tech,Wake Forest,-1.5,150.5,-120.0,100.0,DraftKings
+2027-01-02T02:55:00Z,401905608,Florida International,Sam Houston,-2.5,164.5,-147.0,122.0,DraftKings
+2027-01-02T02:55:00Z,401902304,South Carolina,LSU,-12.5,149.5,-890.0,640.0,DraftKings
+2027-01-02T02:55:00Z,401925719,Bethune-Cookman,Florida A&M,15.5,142.5,,,DraftKings
+2027-01-02T02:55:00Z,401921896,Michigan State,Nebraska,-3.5,149.5,-170.0,140.0,DraftKings
+2027-01-02T02:55:00Z,401905220,North Carolina A&T,Charleston,-11.5,157.5,-850.0,610.0,DraftKings
+2027-01-02T02:55:00Z,401905611,Missouri State,New Mexico State,-10.5,137.5,-512.0,395.0,DraftKings
+2027-01-02T02:55:00Z,401902303,Missouri,Arkansas,-7.5,152.5,-303.0,244.0,DraftKings
+2027-01-02T02:55:00Z,401925845,Maryland Eastern Shore,Morgan State,-7.5,137.5,,,DraftKings
+2027-01-02T02:55:00Z,401918107,North Carolina,Boston College,1.5,144.5,-110.0,-110.0,DraftKings
+2027-01-02T02:55:00Z,401922775,Utah,UCF,-10.5,149.5,-595.0,451.0,DraftKings
+2027-01-02T02:55:00Z,401917395,UC Santa Barbara,UC Riverside,7.5,141.5,243.0,-302.0,DraftKings
+2027-01-02T02:55:00Z,401917397,Cal State Northridge,Utah Valley,-2.5,162.5,-146.0,120.0,DraftKings
+2027-01-02T02:55:00Z,401902306,Kentucky,Oklahoma,1.5,143.5,-101.0,-120.0,DraftKings
+2027-01-02T02:55:00Z,401911969,Arkansas State,Marshall,1.5,169.5,-109.0,-111.0,DraftKings
+2027-01-02T02:55:00Z,401913271,Maine,Bryant,-8.5,132.5,,,DraftKings
+2027-01-02T02:55:00Z,401913434,Portland State,Montana,1.5,146.5,102.0,-123.0,DraftKings
+2027-01-02T02:55:00Z,401927221,Saint Joseph's,George Washington,-8.5,147.5,-394.0,311.0,DraftKings
+2027-01-02T02:55:00Z,401927222,St. Bonaventure,Saint Louis,-10.5,152.5,-563.0,430.0,DraftKings
+2027-01-02T02:55:00Z,401927218,Fordham,La Salle,4.5,146.5,167.0,-204.0,DraftKings
+2027-01-02T02:55:00Z,401911841,Tennessee Tech,Furman,1.5,171.5,-105.0,-115.0,DraftKings
+2027-01-02T02:55:00Z,401911699,Southern Indiana,Southeast Missouri State,-8.5,147.5,-383.0,303.0,DraftKings
+2027-01-02T02:55:00Z,401911548,Tennessee State,Eastern Illinois,12.5,146.5,,,DraftKings
+2027-01-02T02:55:00Z,401911564,UT Martin,Lindenwood,6.5,145.5,228.0,-282.0,DraftKings
+2027-01-02T02:55:00Z,401911689,SIU Edwardsville,Western Illinois,5.5,133.5,181.0,-221.0,DraftKings
+2027-01-02T02:55:00Z,401927219,George Mason,Rhode Island,4.5,138.5,152.0,-185.0,DraftKings
+2027-01-02T02:55:00Z,401925929,South Carolina State,Howard,-12.5,147.5,,,DraftKings
+2027-01-02T02:55:00Z,401925645,Arkansas-Pine Bluff,Alabama A&M,-14.5,139.5,,,DraftKings
+2027-01-02T02:55:00Z,401922529,Indiana State,Illinois State,-12.5,144.5,-940.0,660.0,DraftKings
+2027-01-02T02:55:00Z,401928364,Southern,Texas Southern,-2.5,161.5,,,DraftKings
+2027-01-02T02:55:00Z,401913431,Utah Tech,Eastern Washington,-4.5,162.5,-192.0,158.0,DraftKings
+2027-01-02T02:55:00Z,401905609,Western Kentucky,Jacksonville State,7.5,145.5,229.0,-284.0,DraftKings
+2027-01-02T02:55:00Z,401913432,Southern Utah,Idaho,-8.5,151.5,-393.0,310.0,DraftKings
+2027-01-02T02:55:00Z,401911840,East Tennessee State,Samford,-1.5,147.5,-113.0,-107.0,DraftKings
+2027-01-02T02:55:00Z,401911422,Hawai'i,San José State,-2.5,145.5,-138.0,114.0,DraftKings
+2027-01-02T02:55:00Z,401921272,Army,Loyola Maryland,4.5,137.5,,,DraftKings
+2027-01-02T02:55:00Z,401918102,SMU,Virginia,-13.5,148.5,-1000.0,700.0,DraftKings
+2027-01-02T02:55:00Z,401918101,Stanford,Louisville,-12.5,140.5,-810.0,592.0,DraftKings
+2027-01-02T02:55:00Z,401921894,UCLA,Maryland,5.5,146.5,177.0,-217.0,DraftKings
+2027-01-02T02:55:00Z,401927220,Loyola Chicago,Richmond,1.5,148.5,-104.0,-116.0,DraftKings
+2027-01-02T02:55:00Z,401902310,Florida,Texas,-1.5,153.5,-124.0,103.0,DraftKings
+2027-01-02T02:55:00Z,401905607,Delaware,Liberty,-10.5,143.5,-585.0,445.0,DraftKings
+2027-01-02T02:55:00Z,401902305,Alabama,Mississippi State,1.5,167.5,-101.0,-119.0,DraftKings
+2027-01-02T02:55:00Z,401913433,Northern Arizona,Idaho State,1.5,143.5,105.0,-126.0,DraftKings
+2027-01-02T02:55:00Z,401917597,Santa Clara,Pacific,6.5,152.5,223.0,-276.0,DraftKings
+2027-01-02T02:55:00Z,401917394,UC Irvine,Cal State Fullerton,2.5,158.5,126.0,-153.0,DraftKings
+2027-01-02T02:55:00Z,401917599,Denver,San Francisco,-9.5,138.5,-462.0,360.0,DraftKings
+2027-01-02T02:55:00Z,401905216,Northeastern,UNC Wilmington,-12.5,156.5,-850.0,610.0,DraftKings
+2027-01-02T02:55:00Z,401911537,New Mexico,UTEP,11.5,147.5,479.0,-640.0,DraftKings
+2027-01-02T02:55:00Z,401902309,Vanderbilt,Tennessee,2.5,146.5,121.0,-147.0,DraftKings
+2027-01-02T02:55:00Z,401911403,Grand Canyon,UC Davis,12.5,153.5,660.0,-930.0,DraftKings
+2027-01-02T02:55:00Z,401921836,Illinois,Wisconsin,13.5,166.5,750.0,-1100.0,DraftKings
+2027-01-02T02:55:00Z,401924917,North Dakota,UNLV,-15.5,157.5,-1620.0,1040.0,DraftKings
+2027-01-02T02:55:00Z,401917393,Cal Poly,California Baptist,1.5,154.5,103.0,-124.0,DraftKings
+2027-01-02T02:55:00Z,401922773,TCU,Houston,-13.5,142.5,-1040.0,720.0,DraftKings
+2027-01-02T02:55:00Z,401922771,Colorado,Oklahoma State,-12.5,154.5,-850.0,610.0,DraftKings
+2027-01-02T02:55:00Z,401917598,Pepperdine,Portland,4.5,154.5,164.0,-200.0,DraftKings
+2027-01-02T02:55:00Z,401913435,Northern Colorado,Montana State,-12.5,152.5,-860.0,620.0,DraftKings
+2027-01-02T02:55:00Z,401911438,Nevada,Wyoming,1.5,148.5,-108.0,-111.0,DraftKings
+2027-01-02T02:55:00Z,401902307,Auburn,Texas A&M,-4.5,164.5,-182.0,150.0,DraftKings
+2027-01-02T02:55:00Z,401917396,UC San Diego,Long Beach State,1.5,143.5,102.0,-123.0,DraftKings
+2027-01-02T02:55:00Z,401917392,Cal State Bakersfield,Sacramento State,-2.5,157.5,-134.0,111.0,DraftKings
+2027-01-02T02:55:00Z,401917595,San Diego,Saint Mary's,-12.5,150.5,-700.0,517.0,DraftKings
+2027-01-02T02:55:00Z,401922770,BYU,Arizona State,1.5,150.5,-103.0,-117.0,DraftKings
+2027-01-02T02:55:00Z,401917596,Loyola Marymount,Seattle U,-10.5,143.5,-566.0,432.0,DraftKings
